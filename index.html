@@ -4,61 +4,35 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CometYard Studio</title>
-<meta name="description" content="CometYard Studio — estúdio independente de aplicativos e jogos para Android, iPhone e Windows. Independent studio building apps and games.">
-<style>
-  :root{--ink:#14161a;--muted:#5b6472;--line:#e4e7ec;--bg:#fbfcfd;--accent:#2b5fd9}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
-  header{padding:72px 0 44px;border-bottom:1px solid var(--line)}
-  .logo{display:flex;align-items:center;gap:12px;font-size:25px;font-weight:650;letter-spacing:-.02em}
-  .dot{width:13px;height:13px;border-radius:50%;background:var(--accent);flex:none}
-  .tag{margin:20px 0 0;font-size:19px;color:var(--muted);max-width:52ch}
-  .en{color:var(--muted);font-size:15px;margin-top:6px}
-  h2{font-size:14px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:52px 0 18px;font-weight:600}
-  ul.prod{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
-  ul.prod li{padding:15px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:18px;align-items:baseline}
-  .name{font-weight:600}
-  .desc{color:var(--muted);font-size:14.5px;display:block;font-weight:400;margin-top:3px}
-  .soon{color:var(--muted);font-size:12.5px;white-space:nowrap;border:1px solid var(--line);padding:3px 9px;border-radius:999px;background:#fff}
-  .box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-top:8px}
-  .box p{margin:7px 0;font-size:15px}
-  a{color:var(--accent)}
-  footer{margin:56px 0 72px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-  footer a{margin-right:18px}
-</style>
+<meta name="description" content="CometYard Studio: estúdio brasileiro de aplicativos e jogos para Android, iPhone e Windows. Brazilian studio building apps and games.">
+<link rel="stylesheet" href="estilo.css">
 </head>
-<body>
-<div class="wrap">
+<body><div class="wrap">
+<header><a class="logo" href="index.html"><span class="dot"></span>CometYard Studio</a><nav><a href="index.html#produtos">Produtos</a><a href="sobre.html">Sobre</a><a href="suporte.html">Suporte</a></nav></header>
 
-<header>
-  <div class="logo"><span class="dot"></span>CometYard Studio</div>
-  <p class="tag">Estúdio independente que cria aplicativos e jogos simples, leves e sem complicação, para Android, iPhone e Windows.</p>
-  <p class="en">An independent studio building simple, lightweight apps and games for Android, iPhone and Windows.</p>
-</header>
+<h1>Aplicativos e jogos simples, leves e sem complicação.</h1>
+<p class="en">Simple, lightweight apps and games, with no fuss. For Android, iPhone and Windows.</p>
+<p class="sub">Estúdio brasileiro de Frederico Westphalen, Rio Grande do Sul, que cria aplicativos e jogos para Android, iPhone e Windows.</p>
 
-<h2>Produtos / Products</h2>
-<ul class="prod">
-  <li><span><span class="name">Cronômetro Flutuante</span><span class="desc">Cronômetro que fica flutuando sobre os outros aplicativos. / A timer that floats over your other apps.</span></span><span class="soon">em breve</span></li>
-  <li><span><span class="name">Florada</span><span class="desc">Jogo de lógica com flores, calmo e sem pressa. / A calm flower logic game.</span></span><span class="soon">em breve</span></li>
-  <li><span><span class="name">Sono Reparador</span><span class="desc">Sons para dormir e despertador suave. / Sleep sounds and a gentle alarm.</span></span><span class="soon">em breve</span></li>
-</ul>
+<h2 id="produtos">Disponível agora / Available now</h2>
+<div class="feature"><img src="img-cronometro.svg" alt="Cronômetro Flutuante"><div><strong>Cronômetro Flutuante</strong><p>Um cronômetro que fica por cima dos outros aplicativos, para você marcar o tempo sem sair do que está fazendo.</p><p class="en">A timer that stays on top of your other apps, so you can track time without leaving what you are doing.</p><a class="btn" href="https://apps.apple.com/app/id6837468525">Baixar na App Store / Download on the App Store</a><a href="cronometro-flutuante.html">Saiba mais / Learn more</a></div></div>
+
+<h2>Em breve / Coming soon</h2>
+<div class="grid">
+<a class="card" href="sono-reparador.html"><img src="img-sono.svg" alt="Sono Reparador"><span><strong>Sono Reparador</strong><span class="d">Sons para dormir, canções de ninar e despertador suave.<br>Sleep sounds, lullabies and a gentle alarm.</span><span class="badge">Em breve / Coming soon</span></span></a>
+<a class="card" href="florada.html"><img src="img-florada.svg" alt="Florada"><span><strong>Florada</strong><span class="d">Jogo de lógica com flores, calmo e sem pressa.<br>A calm flower logic game.</span><span class="badge">Em breve / Coming soon</span></span></a>
+<a class="card" href="cometyard-basquete.html"><img src="img-basquete.svg" alt="CometYard Basquete"><span><strong>CometYard Basquete</strong><span class="d">Jogo de basquete com partidas rápidas e carreira.<br>A basketball game with quick matches and a career.</span><span class="badge">Em breve / Coming soon</span></span></a>
+<a class="card" href="vaga-certa.html"><img src="img-vaga.svg" alt="Vaga Certa"><span><strong>Vaga Certa</strong><span class="d">Quebra-cabeça de carros: tire o carro da vaga.<br>Car puzzle: get the car out of the spot.</span><span class="badge">Em breve / Coming soon</span></span></a>
+<a class="card" href="trincas-de-lume.html"><img src="img-trincas.svg" alt="Trincas de Lume"><span><strong>Trincas de Lume</strong><span class="d">Junte três frutas iguais com o Pingo.<br>Match three fruits with Pingo.</span><span class="badge">Em breve / Coming soon</span></span></a>
+<a class="card" href="blocos-da-mare.html"><img src="img-blocos.svg" alt="Blocos da Maré"><span><strong>Blocos da Maré</strong><span class="d">Gire e encaixe blocos com a Nina.<br>Rotate and fit blocks with Nina.</span><span class="badge">Em breve / Coming soon</span></span></a>
+<a class="card" href="mosaico-do-jardim.html"><img src="img-mosaico.svg" alt="Mosaico do Jardim"><span><strong>Mosaico do Jardim</strong><span class="d">Complete mosaicos coloridos com a Mila.<br>Complete colorful mosaics with Mila.</span><span class="badge">Em breve / Coming soon</span></span></a>
+<a class="card" href="relatorio-de-campo-leve.html"><img src="img-relatorio.svg" alt="Relatório de Campo Leve"><span><strong>Relatório de Campo Leve</strong><span class="d">Anote horas e atividades de campo de forma simples.<br>Log your field hours and activities simply.</span><span class="badge">Em breve / Coming soon</span></span></a>
+</div>
+<p class="en">E outros jogos em desenvolvimento. / More games in development.</p>
 
 <h2>A empresa / The company</h2>
-<div class="box">
-  <p><strong>COMETYARD STUDIO LTDA</strong></p>
-  <p>CNPJ 70.419.709/0001-01</p>
-  <p>Frederico Westphalen, Rio Grande do Sul, Brasil</p>
-  <p>Contato / Contact: <a href="mailto:contact@cometyardstudio.com">contact@cometyardstudio.com</a></p>
-</div>
+<div class="box"><p><strong>COMETYARD STUDIO LTDA</strong></p><p>CNPJ 70.419.709/0001-01</p><p>Endereço / Address: Rua Tenente Lira, 683, Centro, Frederico Westphalen - RS, 98400-000, Brasil</p><p>Telefone / Phone: <a href="tel:+5555996095500">+55 55 99609-5500</a></p><p>E-mail: <a href="mailto:contact@cometyardstudio.com">contact@cometyardstudio.com</a></p><p><a href="sobre.html">Sobre a empresa / About us</a></p></div>
 
-<footer>
-  <a href="privacidade.html">Privacidade / Privacy</a>
-  <a href="termos.html">Termos / Terms</a>
-  <a href="suporte.html">Suporte / Support</a>
-  <p>© 2026 CometYard Studio LTDA</p>
-</footer>
-
-</div>
-</body>
+<footer><a href="sobre.html">Sobre / About</a><a href="suporte.html">Suporte / Support</a><a href="privacidade.html">Privacidade / Privacy</a><a href="termos.html">Termos / Terms</a><p>COMETYARD STUDIO LTDA · CNPJ 70.419.709/0001-01<br>Rua Tenente Lira, 683, Centro, Frederico Westphalen - RS, 98400-000, Brasil<br><a href="tel:+5555996095500">+55 55 99609-5500</a> · <a href="mailto:contact@cometyardstudio.com">contact@cometyardstudio.com</a></p><p>© 2026 COMETYARD STUDIO LTDA</p></footer>
+</div></body>
 </html>
