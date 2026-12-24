@@ -57,7 +57,7 @@ function render(D,slug,language,locked,filter) {
   } else if(isLaw) {
     const lang=key.startsWith('pt')?'pt':'en'
     const doc=legal[slug]
-    content=`<article class="wrap reading">${back}<h1>${heading}</h1><p>${t[32]}</p><div class="filters" role="group" aria-label="${t[11]}"><button data-doc="pt" lang="pt" aria-pressed="${lang==='pt'}">Português</button><button data-doc="en" lang="en" aria-pressed="${lang==='en'}">English</button></div>${['pt','en'].map(l=>`<section dir="ltr" lang="${l}" ${lang===l?'':'hidden'}><p class="date">${l==='pt'?'Última atualização: 15 de dezembro de 2026':'Last updated: 15 December 2026'}</p>${doc[l]}</section>`).join('')}</article>`
+    content=`<article class="wrap reading">${back}<h1>${heading}</h1><p>${t[32]}</p><div class="filters" role="group" aria-label="${t[11]}"><button data-doc="pt" lang="pt" aria-pressed="${lang==='pt'}">Português</button><button data-doc="en" lang="en" aria-pressed="${lang==='en'}">English</button></div>${['pt','en'].map(l=>`<section dir="ltr" lang="${l}" ${lang===l?'':'hidden'}><p class="date">${slug==='privacidade'?(l==='pt'?'Última atualização: 24 de dezembro de 2026':'Last updated: 24 December 2026'):(l==='pt'?'Última atualização: 15 de dezembro de 2026':'Last updated: 15 December 2026')}</p>${doc[l]}</section>`).join('')}</article>`
   } else if(missing) {
     content=`<section class="wrap lost"><h1>404</h1><a class="primary" href="${url('index','#produtos')}">${svg('grid')}${t[5]}</a></section>`
   } else if(isAbout) {
