@@ -3346,6 +3346,6 @@ window.COMET={
  },
  "stores": {
   "apple": "https://apps.apple.com/app/id6837468525",
-  "google": ""
+  "google": "https://play.google.com/store/apps/details?id=br.dornelles.alphacronometro"
  }
 };
