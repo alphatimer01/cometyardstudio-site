@@ -1,8 +1,8 @@
 function render(D,slug,language,locked,filter) {
-  const {names,products,copy,aliases,english,legal,company,timer,stores}=D
+  const {names,products,copy,aliases,english,legal,company,titles,stores}=D
   const key=aliases[language]||language, t=key==='en-GB'?english:copy[key], n=company[key]||company.en, home=slug==='index', missing=slug==='404', id=products.findIndex(p=>p[2]===slug)
   const rtl=['he','ar','fa','ur'].includes(key)
-  const title=i=>i===0?(timer[key]||timer.en):products[i][1]
+  const title=i=>{const n=titles[products[i][0]];return n[key]||n.en}
   const isLaw=Object.hasOwn(legal,slug), isAbout=slug==='sobre', isSupport=slug==='suporte'
   const icons={
     globe:'<circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.1" ry="9.4"/><path d="M3 12h18"/>',
