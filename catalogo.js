@@ -119,6 +119,11 @@ window.COMET={
    "14",
    "Partes do Mundo",
    "partes-do-mundo"
+  ],
+  [
+   "16",
+   "Selvaro: Perdido na Ilha",
+   "selvaro"
   ]
  ],
  "copy": {
@@ -3462,6 +3467,49 @@ window.COMET={
    "ko": "세계의 조각",
    "bn": "পৃথিবীর টুকরো"
   },
+  "16": {
+   "pt": "Selvaro: Perdido na Ilha",
+   "pt-PT": "Selvaro: Perdido na Ilha",
+   "en": "Selvaro: Lost on the Island",
+   "sw": "Selvaro: Kupotea Kisiwani",
+   "he": "Selvaro: אבודים באי",
+   "th": "Selvaro: ติดเกาะ",
+   "vi": "Selvaro: Lạc trên đảo",
+   "ms": "Selvaro: Sesat di Pulau",
+   "fil": "Selvaro: Naligaw sa Isla",
+   "bn": "Selvaro: দ্বীপে নিখোঁজ",
+   "fa": "Selvaro: گمشده در جزیره",
+   "ur": "Selvaro: جزیرے پر گمشدہ",
+   "ta": "Selvaro: தீவில் தொலைந்தவர்",
+   "es": "Selvaro: La isla perdida",
+   "fr": "Selvaro: L'île perdue",
+   "de": "Selvaro: Die verlorene Insel",
+   "it": "Selvaro: L'isola perduta",
+   "nl": "Selvaro: Het verloren eiland",
+   "ca": "Selvaro: L'illa perduda",
+   "pl": "Selvaro: Zaginiona wyspa",
+   "cs": "Selvaro: Ztracený ostrov",
+   "sk": "Selvaro: Stratený ostrov",
+   "sv": "Selvaro: Vilse på ön",
+   "fi": "Selvaro: Eksyksissä saarella",
+   "nb": "Selvaro: Strandet på øya",
+   "ro": "Selvaro: Insula pierdută",
+   "lt": "Selvaro: Pasiklydus saloje",
+   "el": "Selvaro: Χαμένοι στο Νησί",
+   "tr": "Selvaro: Adada Kaybolmak",
+   "hi": "Selvaro: टापू पर लापता",
+   "zh-Hans": "Selvaro: 迷失孤岛",
+   "zh-Hant": "Selvaro: 受困孤島",
+   "ja": "Selvaro: 島に取り残されて",
+   "ko": "Selvaro: 외딴섬 표류기",
+   "id": "Selvaro: Terdampar di Pulau",
+   "sr": "Selvaro: Изгубљено острво",
+   "bg": "Selvaro: Изгубеният остров",
+   "ru": "Selvaro: Затерянный остров",
+   "uk": "Selvaro: Загублений острів",
+   "ar": "Selvaro: ضياع في الجزيرة",
+   "te": "Selvaro: దీవిలో ఒంటరిగా"
+  },
   "01": {
    "pt": "Cronômetro Flutuante CometYard",
    "en": "Floating Stopwatch CometYard",
@@ -3853,5 +3901,216 @@ window.COMET={
  "stores": {
   "apple": "https://apps.apple.com/app/id6837468525",
   "google": "https://play.google.com/store/apps/details?id=br.dornelles.alphacronometro"
+ },
+ "more": {
+  "16": {
+   "textos": {
+    "pt": [
+     "Explore duas ilhas de dinossauros, cuide de um filhote e volte para casa.",
+     "Seu avião caiu, e a única saída é atravessar a ilha. Corra, pule, nade e resolva enigmas em duas ilhas cheias de dinossauros, ao lado de um filhote que adotou você."
+    ],
+    "pt-PT": [
+     "Explora duas ilhas de dinossauros, cuida de uma cria e regressa a casa.",
+     "O teu avião caiu, e a única saída é atravessar a ilha. Corre, salta, nada e resolve enigmas em duas ilhas cheias de dinossauros, ao lado de uma cria que te adotou."
+    ],
+    "en": [
+     "Explore two dinosaur islands, care for a baby dino and find your way home.",
+     "Your plane has crashed, and the only way out is across the island. Run, jump, swim and solve puzzles on two islands full of dinosaurs, alongside a baby dino that has adopted you."
+    ],
+    "sw": [
+     "Chunguza visiwa viwili vya dinosaria, mtunze mtoto wao na urudi nyumbani.",
+     "Ndege yako imeanguka, na njia pekee ya kutoka ni kuvuka kisiwa. Kimbia, ruka, ogelea na utatue mafumbo pamoja na mtoto wa dinosaria anayekuona kama familia yake. Kuna hatua 20 katika visiwa viwili, nguvu saba, maadui wakubwa ishirini na siri kila mahali. Chagua au unda mhusika wako mwenyewe, kana kwamba ni wewe."
+    ],
+    "rw": [
+     "Sura ibirwa bibiri bya dinozoro, wite ku kana ka dinozoro kandi ushake inzira isubira mu rugo.",
+     "Indege yawe yaraguye, kandi inzira yonyine yo kuvamo ni ukwambuka ikirwa. Iruka, simbuka, oga kandi ukemure ibisakuzo ku birwa bibiri byuzuye dinozoro, uri kumwe n'akana ka dinozoro kakugize umubyeyi wako."
+    ],
+    "mg": [
+     "Tsidiho ny nosy roa misy dinôzôro, karakarao ny zanaka dinôzôro ary mitadiava lalana hody.",
+     "Nianjera ny fiaramanidinao, ary ny hany lalana ivoahana dia ny miampita ny nosy. Mihazakazaha, mitsambikina, milomanosa ary valio ny ankamantatra ao amin'ny nosy roa feno dinôzôro, miaraka amin'ny zanaka dinôzôro izay nanangana anao."
+    ],
+    "ny": [
+     "Onani zilumba ziwiri za madinosaur, samalirani mwana wa dinosaur ndipo bwererani kunyumba.",
+     "Ndege yanu yagwa, ndipo njira yokha yotulukira ndi kuwoloka chilumbacho. Thamangani, dumphani, sambirani ndi kuthetsa zododometsa pa zilumba ziwiri zodzaza ndi madinosaur, limodzi ndi mwana wa dinosaur amene wakutengani kukhala wake."
+    ],
+    "ee": [
+     "Dzro dinosaur ƒukpo eve me, kpɔ dinosaur vi aɖe dzi eye nàkpɔ mɔ atrɔ ayi aƒe.",
+     "Wò yameʋu ge, eye mɔ ɖeka kolia si dzi nàto ado le afi sia enye be nàtso ƒukpoa me. Ƒu du, ti kpo, ƒu tsi eye nàɖe adzowo gɔme le ƒukpo eve siwo me dinosaurwo yɔ fũ, wò kple dinosaur vi si xɔ wò abe dzila ene."
+    ],
+    "he": [
+     "מסע בשני איי דינוזאורים: לשמור על דינוזאור קטן ולחזור הביתה.",
+     "המטוס שלך התרסק, והדרך היחידה החוצה עוברת דרך האי. רצים, קופצים, שוחים ופותרים חידות עם דינוזאור קטן שאימץ אותך כמשפחה. מחכים לך 20 שלבים בשני איים, שבעה כוחות, עשרים בוסים וסודות בכל מקום. אפשר לבחור דמות או ליצור אחת שנראית בדיוק כמוך."
+    ],
+    "th": [
+     "สำรวจเกาะไดโนเสาร์สองเกาะ ดูแลลูกไดโนเสาร์ แล้วหาทางกลับบ้าน",
+     "เครื่องบินของคุณตก และทางออกเดียวคือต้องข้ามเกาะไปให้ได้ วิ่ง กระโดด ว่ายน้ำ และไขปริศนาไปกับลูกไดโนเสาร์ที่เห็นคุณเป็นครอบครัว มี 20 ด่านบนสองเกาะ พลังเจ็ดอย่าง บอสยี่สิบตัว และความลับอยู่ทุกที่ เลือกหรือสร้างตัวละครของคุณเอง ให้เหมือนเป็นตัวคุณ"
+    ],
+    "vi": [
+     "Khám phá hai đảo khủng long, chăm sóc một bé khủng long và tìm đường về nhà.",
+     "Máy bay của bạn đã rơi, và lối thoát duy nhất là băng qua hòn đảo. Hãy chạy, nhảy, bơi và giải đố cùng bé khủng long đã xem bạn là gia đình. Có 20 màn trên hai hòn đảo, bảy sức mạnh, hai mươi trùm và bí mật ở khắp nơi. Hãy chọn hoặc tự tạo nhân vật của riêng bạn, như thể đó chính là bạn."
+    ],
+    "ms": [
+     "Terokai dua pulau dinosaur, jaga anak dino dan cari jalan pulang.",
+     "Kapal terbang anda terhempas, dan satu-satunya jalan keluar ialah merentas pulau. Lari, lompat, berenang dan selesaikan teka-teki bersama anak dinosaur yang menganggap anda keluarganya. Ada 20 peringkat di dua pulau, tujuh kuasa, dua puluh bos dan rahsia di merata tempat. Pilih atau bina watak anda sendiri, seolah-olah itu anda."
+    ],
+    "fil": [
+     "Galugarin ang dalawang isla ng dinosaur, alagaan ang munting dino at umuwi.",
+     "Bumagsak ang eroplano mo, at ang tanging daan palabas ay ang tawirin ang isla. Tumakbo, tumalon, lumangoy at lumutas ng mga palaisipan kasama ang isang munting dinosaur na itinuring kang pamilya. May 20 stage sa dalawang isla, pitong power, dalawampung boss at mga sikreto kahit saan. Pumili o gumawa ng sarili mong character, na parang ikaw mismo."
+    ],
+    "bn": [
+     "দুটি ডাইনোসরের দ্বীপ ঘুরে দেখো, ছানাটির যত্ন নাও আর বাড়ি ফেরো।",
+     "তোমার বিমান ভেঙে পড়েছে, আর বেরোনোর একমাত্র পথ দ্বীপ পেরিয়ে। দৌড়াও, লাফাও, সাঁতার কাটো আর ধাঁধার সমাধান করো; সঙ্গে আছে একটি ছোট্ট ডাইনোসর ছানা, যে তোমাকেই পরিবার বলে মেনে নিয়েছে। দুই দ্বীপে ২০টি লেভেল, সাতটি পাওয়ার, কুড়িজন বস আর সবখানে গোপন জিনিস। নিজের চরিত্র বেছে নাও বা বানাও, ঠিক যেন তুমিই।"
+    ],
+    "fa": [
+     "دو جزیره‌ی دایناسورها را بگرد، از یک بچه‌دایناسور مراقبت کن و به خانه برگرد.",
+     "هواپیمایت سقوط کرده و تنها راه نجات گذشتن از جزیره است. بدو، بپر، شنا کن و معماها را حل کن، همراه بچه‌دایناسوری که تو را خانواده‌ی خودش می‌داند. ۲۰ مرحله در دو جزیره، هفت قدرت، بیست حریف بزرگ و رازهایی در همه‌جا منتظرت هستند. شخصیت خودت را انتخاب کن یا بساز، انگار خودت هستی."
+    ],
+    "ur": [
+     "ڈائنوسار کے دو جزیرے دیکھیں، ان کے ننھے بچے کو سنبھالیں اور گھر لوٹیں۔",
+     "آپ کا جہاز گر گیا ہے اور نکلنے کا واحد راستہ جزیرہ پار کرنا ہے۔ دوڑیں، کودیں، تیریں اور پہیلیاں سلجھائیں، اس ننھے ڈائنوسار کے ساتھ جس نے آپ کو اپنا خاندان مان لیا ہے۔ دو جزیروں پر 20 لیول، سات پاورز، بیس باس اور ہر جگہ راز ہیں۔ اپنا کردار چنیں یا خود بنائیں، جیسے وہ آپ ہی ہوں۔"
+    ],
+    "ta": [
+     "இரண்டு டைனோசர் தீவுகளைச் சுற்றி, குட்டியைக் காத்து, வீடு திரும்புங்கள்.",
+     "உங்கள் விமானம் விழுந்துவிட்டது; தீவைக் கடப்பதுதான் ஒரே வழி. உங்களைக் குடும்பமாக ஏற்றுக்கொண்ட குட்டி டைனோசருடன் ஓடுங்கள், தாவுங்கள், நீந்துங்கள், புதிர்களை விடுவியுங்கள். இரண்டு தீவுகளில் 20 லெவல்கள், ஏழு பவர்கள், இருபது பாஸ்கள், எங்கும் ரகசியங்கள் உள்ளன. உங்களைப் போலவே ஒரு கேரக்டரைத் தேர்ந்தெடுங்கள் அல்லது உருவாக்குங்கள்."
+    ],
+    "es": [
+     "Explora dos islas de dinosaurios, cuida de una cría y vuelve a casa.",
+     "Tu avión se estrelló y la única salida es cruzar la isla. Corre, salta, nada y resuelve acertijos en dos islas llenas de dinosaurios, junto a una cría que te ha adoptado."
+    ],
+    "fr": [
+     "Explore deux îles de dinosaures, veille sur un bébé dino et rentre chez toi.",
+     "Ton avion s'est écrasé, et la seule issue est de traverser l'île. Cours, saute, nage et résous des énigmes sur deux îles pleines de dinosaures, avec un bébé dino qui te considère comme sa famille."
+    ],
+    "de": [
+     "Erkunde zwei Dino-Inseln, kümmere dich um ein Dino-Baby und kehre heim.",
+     "Dein Flugzeug ist abgestürzt, und der einzige Ausweg führt quer über die Insel. Laufe, springe, schwimme und löse Rätsel auf zwei Inseln voller Dinosaurier, zusammen mit einem Dino-Baby, das dich ins Herz geschlossen hat."
+    ],
+    "it": [
+     "Esplora due isole di dinosauri, prenditi cura di un cucciolo e torna a casa.",
+     "Il tuo aereo è caduto e l'unica via d'uscita è attraversare l'isola. Corri, salta, nuota e risolvi enigmi su due isole piene di dinosauri, insieme a un cucciolo che ti ha adottato."
+    ],
+    "nl": [
+     "Verken twee dinosauruseilanden, zorg voor een kleintje en keer naar huis terug.",
+     "Je vliegtuig is neergestort en de enige uitweg loopt dwars over het eiland. Ren, spring, zwem en los puzzels op, samen met een kleine dino die jou als familie ziet. Er zijn 20 levels op twee eilanden, zeven krachten, twintig eindbazen en overal geheimen. Kies of maak je eigen personage, alsof jij het zelf bent."
+    ],
+    "ca": [
+     "Explora dues illes de dinosaures, cuida una cria i torna a casa.",
+     "El teu avió ha caigut i l'única sortida és travessar l'illa. Corre, salta, neda i resol enigmes al costat d'una cria de dinosaure que t'ha adoptat. Hi ha 20 nivells en dues illes, set poders, vint grans enemics i secrets a tot arreu. Tria o crea el teu propi personatge, com si fossis tu."
+    ],
+    "pl": [
+     "Zwiedź dwie wyspy dinozaurów, zaopiekuj się maluchem i wróć do domu.",
+     "Twój samolot się rozbił, a jedyna droga prowadzi przez wyspę. Biegaj, skacz, pływaj i rozwiązuj zagadki razem z małym dinozaurem, dla którego jesteś rodziną. Czeka 20 etapów na dwóch wyspach, siedem mocy, dwudziestu bossów i sekrety na każdym kroku. Wybierz lub stwórz własną postać, taką jak ty."
+    ],
+    "cs": [
+     "Prozkoumej dva ostrovy dinosaurů, postarej se o mládě a vrať se domů.",
+     "Tvoje letadlo spadlo a jediná cesta ven vede přes ostrov. Běhej, skákej, plav a řeš hádanky spolu s malým dinosaurem, který si tě vybral za rodinu. Čeká tě 20 úrovní na dvou ostrovech, sedm schopností, dvacet bossů a všude samá tajemství. Vyber si nebo vytvoř vlastní postavu, přesně podle sebe."
+    ],
+    "sk": [
+     "Preskúmaj dva ostrovy dinosaurov, postaraj sa o mláďa a vráť sa domov.",
+     "Tvoje lietadlo spadlo a jediná cesta von vedie cez ostrov. Behaj, skáč, plávaj a rieš hádanky spolu s malým dinosaurom, ktorý si ťa vybral za rodinu. Čaká ťa 20 úrovní na dvoch ostrovoch, sedem schopností, dvadsať bossov a všade samé tajomstvá. Vyber si alebo vytvor vlastnú postavu, presne podľa seba."
+    ],
+    "sv": [
+     "Utforska två dinosaurieöar, ta hand om en dinounge och hitta hem igen.",
+     "Ditt plan har störtat, och den enda vägen ut går tvärs över ön. Spring, hoppa, simma och lös gåtor tillsammans med en liten dinosaurie som har tagit dig till sig. Här finns 20 banor på två öar, sju krafter, tjugo bossar och hemligheter överallt. Välj eller skapa din egen figur, som om det vore du."
+    ],
+    "fi": [
+     "Tutki kahta dinosaurussaarta, huolehdi poikasesta ja löydä tie kotiin.",
+     "Koneesi putosi, ja ainoa tie pois kulkee saaren halki. Juokse, hyppää, ui ja ratko pulmia pienen dinosauruksen kanssa, joka on ottanut sinut omakseen. Luvassa on 20 kenttää kahdella saarella, seitsemän voimaa, kaksikymmentä pomoa ja salaisuuksia kaikkialla. Valitse tai luo oma hahmosi, aivan kuin se olisit sinä."
+    ],
+    "nb": [
+     "Utforsk to dinosaurøyer, pass på en dinounge og finn veien hjem.",
+     "Flyet ditt har styrtet, og den eneste veien ut går tvers over øya. Løp, hopp, svøm og løs gåter sammen med en liten dinosaur som har tatt deg til seg. Det er 20 brett på to øyer, sju krefter, tjue bosser og hemmeligheter overalt. Velg eller lag din egen figur, som om det var deg."
+    ],
+    "ro": [
+     "Explorează două insule cu dinozauri, ai grijă de un pui și întoarce-te acasă.",
+     "Avionul tău s-a prăbușit, iar singura ieșire este să traversezi insula. Aleargă, sari, înoată și rezolvă enigme alături de un pui de dinozaur care te-a adoptat. Te așteaptă 20 de niveluri pe două insule, șapte puteri, douăzeci de șefi și secrete peste tot. Alege sau creează propriul personaj, ca și cum ai fi tu."
+    ],
+    "lt": [
+     "Tyrinėk dvi dinozaurų salas, rūpinkis dinozauriuku ir grįžk namo.",
+     "Tavo lėktuvas nukrito, o vienintelis kelias veda per salą. Bėk, šok, plauk ir spręsk mįsles kartu su mažu dinozauru, kuris laiko tave savo šeima. Laukia 20 lygių dviejose salose, septynios galios, dvidešimt bosų ir paslaptys visur. Išsirink arba susikurk savo veikėją, tarsi tai būtum tu."
+    ],
+    "el": [
+     "Εξερεύνησε δύο νησιά με δεινόσαυρους, φρόντισε ένα μικρό και γύρνα σπίτι.",
+     "Το αεροπλάνο σου έπεσε και η μόνη διέξοδος είναι να διασχίσεις το νησί. Τρέξε, πήδα, κολύμπα και λύσε γρίφους μαζί με ένα δεινοσαυράκι που σε υιοθέτησε. Σε περιμένουν 20 πίστες σε δύο νησιά, επτά δυνάμεις, είκοσι αρχηγοί και μυστικά παντού. Διάλεξε ή φτιάξε τον δικό σου χαρακτήρα, σαν να ήσουν εσύ."
+    ],
+    "tr": [
+     "İki dinozor adasını keşfet, bir yavruya göz kulak ol ve evine dön.",
+     "Uçağın düştü ve tek çıkış yolu adayı geçmek. Seni ailesi bilen küçük bir dinozorla koş, zıpla, yüz ve bilmeceleri çöz. İki adada 20 bölüm, yedi güç, yirmi büyük düşman ve her yerde sırlar var. Kendi karakterini seç ya da yarat, sanki o senmişsin gibi."
+    ],
+    "hi": [
+     "डायनासोर के दो टापू घूमें, एक नन्हे डायनासोर को सँभालें और घर लौटें।",
+     "आपका विमान गिर गया है, और निकलने का एक ही रास्ता है: टापू को पार करना। डायनासोर से भरे दो टापुओं पर दौड़ें, कूदें, तैरें और पहेलियाँ सुलझाएँ, उस नन्हे डायनासोर के साथ जिसने आपको अपना लिया है।"
+    ],
+    "zh-Hans": [
+     "探索两座恐龙岛，照顾一只恐龙宝宝，踏上回家的路。",
+     "你的飞机坠毁了，唯一的出路就是横穿这座岛。在两座满是恐龙的岛上奔跑、跳跃、游泳、解开谜题，还有一只把你当成家人的恐龙宝宝陪着你。"
+    ],
+    "zh-Hant": [
+     "探索兩座恐龍島，照顧一隻恐龍寶寶，踏上回家的路。",
+     "你的飛機墜毀了，唯一的出路就是橫越這座島。在兩座滿是恐龍的島上奔跑、跳躍、游泳、解開謎題，還有一隻認定你是家人的恐龍寶寶陪著你。"
+    ],
+    "ja": [
+     "恐竜の島を2つ冒険し、恐竜の赤ちゃんを守りながら、家に帰ろう。",
+     "飛行機が墜落し、助かる道は島を横断することだけ。走って、跳んで、泳いで、謎を解きながら、あなたになついた恐竜の赤ちゃんといっしょに、恐竜だらけの2つの島を進みましょう。"
+    ],
+    "ko": [
+     "공룡 섬 두 곳을 탐험하고, 아기 공룡을 돌보며 집으로 돌아가세요.",
+     "비행기가 추락했고, 나갈 길은 섬을 가로지르는 것뿐이에요. 달리고, 뛰고, 헤엄치고, 수수께끼를 풀며 공룡으로 가득한 두 섬을 지나가세요. 당신을 따르는 아기 공룡이 함께해요."
+    ],
+    "id": [
+     "Jelajahi dua pulau dinosaurus, rawat anak dino, dan temukan jalan pulang.",
+     "Pesawatmu jatuh, dan satu-satunya jalan keluar adalah menyeberangi pulau. Lari, lompat, berenang, dan pecahkan teka-teki bersama anak dinosaurus yang menganggapmu keluarga. Ada 20 level di dua pulau, tujuh kekuatan, dua puluh bos, dan rahasia di mana-mana. Pilih atau buat karaktermu sendiri, seolah itu dirimu."
+    ],
+    "bs": [
+     "Istraži dva ostrva s dinosaurima, brini o malom dinosaurusu i vrati se kući.",
+     "Tvoj avion je pao, a jedini izlaz vodi preko ostrva. Trči, skači, plivaj i rješavaj zagonetke na dva ostrva puna dinosaura, zajedno s malim dinosaurusom koji te je usvojio."
+    ],
+    "sq": [
+     "Eksploro dy ishuj me dinosaurë, kujdesu për një dinosaur të vogël dhe gjej rrugën për në shtëpi.",
+     "Avioni yt u rrëzua dhe e vetmja rrugëdalje është përtej ishullit. Vrapo, kërce, noto dhe zgjidh enigma në dy ishuj plot dinosaurë, bashkë me një dinosaur të vogël që të ka birësuar."
+    ],
+    "sr": [
+     "Истражи два острва диносауруса, брини о младунцу и врати се кући.",
+     "Твој авион је пао, а једини излаз води преко острва. Трчи, скачи, пливај и решавај загонетке са малим диносаурусом који те је прихватио као породицу. Чека те 20 нивоа на два острва, седам моћи, двадесет главних противника и тајне на сваком кораку. Изабери или направи свој лик, као да си то ти."
+    ],
+    "bg": [
+     "Изследвай два острова с динозаври, грижи се за малкото и се върни у дома.",
+     "Самолетът ти падна и единственият изход е през острова. Тичай, скачай, плувай и решавай загадки заедно с малко динозавърче, което те прие за свое семейство. Очакват те 20 нива на два острова, седем способности, двайсет главни врага и тайни навсякъде. Избери или направи свой герой, сякаш си ти."
+    ],
+    "ru": [
+     "Исследуй два острова динозавров, заботься о малыше и вернись домой.",
+     "Твой самолёт упал, и единственный выход — пересечь остров. Беги, прыгай, плавай и решай загадки вместе с маленьким динозавром, для которого ты теперь семья. Впереди 20 уровней на двух островах, семь способностей, двадцать боссов и секреты повсюду. Выбери или создай своего персонажа, как будто это ты."
+    ],
+    "uk": [
+     "Досліджуй два острови динозаврів, дбай про малюка й повернися додому.",
+     "Твій літак упав, і єдиний вихід — перетнути острів. Біжи, стрибай, плавай і розв'язуй загадки разом із маленьким динозавром, для якого ти тепер родина. На тебе чекають 20 рівнів на двох островах, сім здібностей, двадцять босів і секрети всюди. Обери або створи власного персонажа, ніби це ти."
+    ],
+    "hy": [
+     "Ուսումնասիրիր դինոզավրերի երկու կղզի, խնամիր փոքրիկ դինոզավրին և գտիր տունդարձի ճանապարհը։",
+     "Քո ինքնաթիռն ընկել է, և միակ ելքը կղզու միջով է։ Վազիր, ցատկիր, լողա և լուծիր հանելուկներ դինոզավրերով լի երկու կղզիներում՝ փոքրիկ դինոզավրի հետ, որը քեզ որդեգրել է։"
+    ],
+    "ar": [
+     "استكشف جزيرتين للديناصورات، واعتنِ بديناصور صغير، وعد إلى بيتك.",
+     "سقطت طائرتك، والمخرج الوحيد هو عبور الجزيرة. اركض واقفز واسبح وحلّ الألغاز في جزيرتين مليئتين بالديناصورات، برفقة ديناصور صغير اختارك عائلةً له."
+    ],
+    "te": [
+     "రెండు డైనోసార్ దీవులు చుట్టి, పిల్ల డైనోసార్‌ను కాపాడుతూ ఇంటికి చేరండి.",
+     "మీ విమానం కూలిపోయింది, బయటపడే దారి ఒక్కటే: దీవిని దాటడం. మిమ్మల్నే తన కుటుంబంగా భావించే పిల్ల డైనోసార్‌తో కలిసి పరిగెత్తండి, దూకండి, ఈదండి, చిక్కుముడులు విప్పండి. రెండు దీవుల్లో 20 లెవెల్స్, ఏడు పవర్స్, ఇరవై బాస్‌లు, అంతటా రహస్యాలు ఉన్నాయి. మీలాగే ఉండే క్యారెక్టర్‌ను ఎంచుకోండి లేదా తయారు చేసుకోండి."
+    ],
+    "ka": [
+     "გამოიკვლიე დინოზავრების ორი კუნძული, იზრუნე პატარა დინოზავრზე და იპოვე გზა სახლისკენ.",
+     "შენი თვითმფრინავი ჩამოვარდა და ერთადერთი გამოსავალი კუნძულის გადაკვეთაა. ირბინე, იხტუნე, იცურე და ამოხსენი თავსატეხები დინოზავრებით სავსე ორ კუნძულზე პატარა დინოზავრთან ერთად, რომელმაც შენ გიშვილა."
+    ]
+   },
+   "fotos": [
+    "selvaro-foto-1.jpg",
+    "selvaro-foto-2.jpg",
+    "selvaro-foto-3.jpg",
+    "selvaro-foto-4.jpg",
+    "selvaro-foto-5.jpg",
+    "selvaro-foto-6.jpg"
+   ],
+   "arte": "arte-30.jpg"
+  }
  }
 };

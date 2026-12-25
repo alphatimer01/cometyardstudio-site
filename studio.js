@@ -1,8 +1,9 @@
 function render(D,slug,language,locked,filter) {
-  const {names,products,copy,aliases,english,legal,company,titles,stores}=D
+  const {names,products,copy,aliases,english,legal,company,titles,stores,more={}}=D
   const key=aliases[language]||language, t=key==='en-GB'?english:copy[key], n=company[key]||company.en, home=slug==='index', missing=slug==='404', id=products.findIndex(p=>p[2]===slug)
   const rtl=['he','ar','fa','ur'].includes(key)
   const title=i=>{const n=titles[products[i][0]];return n[key]||n.en}
+  const own=i=>more[products[i][0]], said=(i,j)=>{const q=own(i);return q?(q.textos[key]||q.textos.en)[j]:t[(j?34:17)+i]}
   const isLaw=Object.hasOwn(legal,slug), isAbout=slug==='sobre', isSupport=slug==='suporte'
   const icons={
     globe:'<circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.1" ry="9.4"/><path d="M3 12h18"/>',
@@ -33,17 +34,17 @@ function render(D,slug,language,locked,filter) {
   const address=`<address dir="ltr">COMETYARD STUDIO LTDA · CNPJ 70.419.709/0001-01<br>Rua Tenente Lira, 683, Centro<br>Frederico Westphalen – RS, 98400-000, Brasil</address>`
   const foot=`<footer><div class="wrap"><div class="info"><div>${mark}<p>${t[15]}</p></div><div><h2>${link('sobre',t[1])}</h2>${address}</div><div><h2>${link('suporte',t[2])}</h2>${email}${phone}</div></div><div class="bottom"><span dir="ltr">© 2026 CometYard Studio Ltda.</span><div>${link('privacidade',t[13])}${link('termos',t[14])}</div></div></div></footer>`
   const panel=`<dialog id="languages" aria-labelledby="lang-heading"><div class="dlg-header"><div><h2 id="lang-heading">${t[11]}</h2><button class="close" aria-label="${t[12]}">${svg('close')}</button></div><label>${svg('search')}<input type="search" aria-label="${t[11]}" placeholder="${t[11]}" autocomplete="off" spellcheck="false" /></label></div><div class="language-list"><button data-locale="auto" dir="ltr">${svg('globe')} Auto ${locked?'':svg('check')}</button>${Object.keys(names).sort((a,b)=>names[a].localeCompare(names[b],'en')).map(k=>`<button dir="auto" data-locale="${k}" lang="${aliases[k]||k}" ${language===k?'class="selected" aria-current="true"':''}>${names[k]}${language===k?svg('check'):''}</button>`).join('')}<div class="empty" hidden>0</div></div></dialog>`
-  const art=i=>i===0?'<div class="art exact"><img src="app-01.png" width="192" height="192" alt="'+title(0)+'"></div>':`<div class="art"><div class="picture pos${i%4} set${Math.floor(i/4)}" aria-hidden="true"></div></div>`
+  const art=i=>own(i)?`<div class="art"><div class="picture" style="background-image:url(${own(i).arte})" aria-hidden="true"></div></div>`:i===0?'<div class="art exact"><img src="app-01.png" width="192" height="192" alt="'+title(0)+'"></div>':`<div class="art"><div class="picture pos${i%4} set${Math.floor(i/4)}" aria-hidden="true"></div></div>`
   const icon=i=>`<img class="icon" width="60" height="60" src="app-${products[i][0]}.${i===3?'webp':'png'}" alt="">`
   const state=i=>`<span class="state ${i===0?'live':''}">${i===0?t[9]:t[10]}</span>`
   // Loja sem link publico confirmado fica como "Em breve", sem botao (nunca um link que da erro)
   const store=(label,href)=>href?`<a href="${href}" target="_blank" rel="noopener noreferrer">${svg('get')}<bdi>${label}</bdi></a>`:`<span class="soon"><bdi>${label}</bdi> · ${t[10]}</span>`
   const shops=`<div class="stores">${store('App Store',stores.apple)}${store('Google Play',stores.google)}</div>`
-  const card=i=>`<article class="card" data-kind="${i<3?'apps':'games'}"${filter==='apps'&&i>=3||filter==='games'&&i<3?' hidden':''}><a href="${url(products[i][2])}">${art(i)}<div class="copy"><div class="row">${state(i)}</div><h3 dir="auto">${title(i)}</h3><p>${t[17+i]}</p></div></a></article>`
+  const card=i=>`<article class="card" data-kind="${i<3?'apps':'games'}"${filter==='apps'&&i>=3||filter==='games'&&i<3?' hidden':''}><a href="${url(products[i][2])}">${art(i)}<div class="copy"><div class="row">${state(i)}</div><h3 dir="auto">${title(i)}</h3><p>${said(i,0)}</p></div></a></article>`
   const gallery=(ids)=>`<div class="gallery">${ids.map(card).join('')}</div>`
   const all=products.map((_,i)=>i)
   const catalogue=`<section class="wrap catalogue" id="produtos" aria-labelledby="cat"><div class="bar"><h2 id="cat">${t[0]}</h2><div class="filters" role="group" aria-label="${t[0]}">${['all','apps','games'].map((f,i)=>`<button aria-pressed="${f===filter}" data-filter="${f}">${i===0?'':svg(i===1?'phone':'game')}${t[6+i]}</button>`).join('')}</div></div>${gallery(all)}</section>`
-  const more=(items,head=t[31])=>`<section class="wrap more"><h2>${head}</h2>${gallery(items)}</section>`
+  const others=(items,head=t[31])=>`<section class="wrap more"><h2>${head}</h2>${gallery(items)}</section>`
   const back=`<a class="back" href="${url('index','#produtos')}">${svg('grid')}${t[0]}</a>`
   let content
   if(home) {
@@ -53,7 +54,7 @@ function render(D,slug,language,locked,filter) {
     content=`<section class="hero"><div class="wrap"><div class="intro"><h1>${title}</h1><p>${t[4]}</p><a class="primary" href="#produtos">${svg('grid')}${t[5]}</a></div></div></section>${catalogue}<section class="wrap strip" aria-labelledby="studio"><div><h2 id="studio">CometYard Studio</h2><p>${n[0]}</p><p>${n[6]}</p></div><div class="ask">${link('sobre',t[1])}${link('suporte',t[2])}</div></section>`
   } else if(id>=0) {
     const ids=all.filter(i=>i!==id&&((i<3)===(id<3)))
-    content=`<div class="wrap">${back}<section class="feature"><div>${art(id)}</div><div class="details"><div class="line">${id===0?"":icon(id)}${state(id)}</div><h1 dir="auto">${heading}</h1><p>${t[17+id]}</p><p>${t[34+id]}</p>${id===0?shops:''}<div class="ask">${link('suporte',t[2])}${link('privacidade',t[13])}</div></div></section></div>${more(ids.slice(ids.filter(i=>i<id).length).concat(ids.filter(i=>i<id)).slice(0,3))}`
+    content=`<div class="wrap">${back}<section class="feature"><div>${art(id)}</div><div class="details"><div class="line">${id===0?"":icon(id)}${state(id)}</div><h1 dir="auto">${heading}</h1><p>${said(id,0)}</p><p>${said(id,1)}</p>${id===0?shops:''}<div class="ask">${link('suporte',t[2])}${link('privacidade',t[13])}</div></div></section>${own(id)?`<section class="shots" dir="ltr">${own(id).fotos.map((f,q)=>`<img src="${f}" width="960" height="432" loading="lazy" alt="${title(id)} · ${q+1}">`).join('')}</section>`:''}</div>${others(ids.slice(ids.filter(i=>i<id).length).concat(ids.filter(i=>i<id)).slice(0,3))}`
   } else if(isLaw) {
     const lang=key.startsWith('pt')?'pt':'en'
     const doc=legal[slug]
@@ -66,9 +67,9 @@ function render(D,slug,language,locked,filter) {
     const ltr=x=>`<bdi dir="ltr">${x}</bdi>`
     content=`<div class="wrap">${back}<section class="company"><div><p class="eyebrow">${t[1]}</p><h1><bdi dir="ltr">CometYard Studio</bdi></h1><p>${t[15]}</p><p>${n[0]}</p><p>${t[4]}</p></div><div class="observatory" aria-hidden="true"></div></section>
 <section class="ways"><h2>${n[1]}</h2><div class="way-grid">${way('hand',n[2],n[3])}${way('globe',n[4],n[5])}${way('shield',t[13],n[6])}${way('screens','<bdi dir="ltr">Android, iPhone, Windows</bdi>',n[7])}</div></section>
-<section class="facts"><h2>${n[8]}</h2><dl>${fact(n[9],ltr('COMETYARD STUDIO LTDA'))}${fact(n[10],ltr('70.419.709/0001-01'))}${fact(n[11],ltr('Rua Tenente Lira, 683, Centro<br>Frederico Westphalen – RS, 98400-000, Brasil'))}${fact(n[12],`<a dir="ltr" href="tel:+5555996095500">+55 55 99609-5500</a>`)}${fact(n[13],`<a dir="ltr" href="mailto:contact@cometyardstudio.com">contact@cometyardstudio.com</a>`)}</dl></section></div>${more([0,3,11],t[0])}`
+<section class="facts"><h2>${n[8]}</h2><dl>${fact(n[9],ltr('COMETYARD STUDIO LTDA'))}${fact(n[10],ltr('70.419.709/0001-01'))}${fact(n[11],ltr('Rua Tenente Lira, 683, Centro<br>Frederico Westphalen – RS, 98400-000, Brasil'))}${fact(n[12],`<a dir="ltr" href="tel:+5555996095500">+55 55 99609-5500</a>`)}${fact(n[13],`<a dir="ltr" href="mailto:contact@cometyardstudio.com">contact@cometyardstudio.com</a>`)}</dl></section></div>${others([0,3,11],t[0])}`
   } else {
     content=`<div class="wrap">${back}<section class="company"><div><h1>${heading}</h1><p>${t[16]}</p><p>${t[29]}</p><p>${t[30]}</p><div class="reach">${email}${phone}</div></div><div class="observatory" aria-hidden="true"></div></section></div>`
   }
-  return {pageTitle,desc:home?t[4]:id>=0?t[17+id]:isLaw?t[32]:isAbout?t[15]+' '+n[0]:t[16],markup:nav+`<main>${content}</main>`+foot+panel,rtl,locale:['lu','shi-Latn','shi-Arab'].includes(language)?key:language==='pt'?'pt-BR':language}
+  return {pageTitle,desc:home?t[4]:id>=0?said(id,0):isLaw?t[32]:isAbout?t[15]+' '+n[0]:t[16],markup:nav+`<main>${content}</main>`+foot+panel,rtl,locale:['lu','shi-Latn','shi-Arab'].includes(language)?key:language==='pt'?'pt-BR':language}
 }
