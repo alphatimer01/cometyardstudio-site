@@ -129,6 +129,11 @@ window.COMET={
    "16",
    "Selvaro: Perdido na Ilha",
    "selvaro"
+  ],
+  [
+   "17",
+   "Cronaro: Uma Aventura no Tempo",
+   "cronaro"
   ]
  ],
  "copy": {
@@ -3558,6 +3563,48 @@ window.COMET={
    "ar": "Selvaro: ضياع في الجزيرة",
    "te": "Selvaro: దీవిలో ఒంటరిగా"
   },
+  "17": {
+   "pt": "Cronaro: Uma Aventura no Tempo",
+   "pt-PT": "Cronaro: Uma Aventura no Tempo",
+   "en": "Cronaro: A Quest Across Time",
+   "sw": "Cronaro: Safari ya Wakati",
+   "es": "Cronaro: Aventura en el tiempo",
+   "fr": "Cronaro: À travers le temps",
+   "de": "Cronaro: Zeitreise-Abenteuer",
+   "it": "Cronaro: Avventura nel tempo",
+   "nl": "Cronaro: Avontuur door de tijd",
+   "ca": "Cronaro: Aventura en el temps",
+   "pl": "Cronaro: Przygoda w czasie",
+   "cs": "Cronaro: Dobrodružství v čase",
+   "sk": "Cronaro: Dobrodružstvo v čase",
+   "sv": "Cronaro: Äventyr genom tiden",
+   "fi": "Cronaro: Seikkailu ajassa",
+   "nb": "Cronaro: Eventyr gjennom tiden",
+   "ro": "Cronaro: Aventură în timp",
+   "lt": "Cronaro: Nuotykis laike",
+   "el": "Cronaro: Περιπέτεια στον χρόνο",
+   "tr": "Cronaro: Zamanda Bir Macera",
+   "hi": "Cronaro: समय का सफ़र",
+   "zh-Hans": "Cronaro: 时空大冒险",
+   "zh-Hant": "Cronaro: 時空大冒險",
+   "ja": "Cronaro: 時をこえる冒険",
+   "ko": "Cronaro: 시간을 넘는 모험",
+   "id": "Cronaro: Menembus Waktu",
+   "sr": "Cronaro: Avantura kroz vreme",
+   "bg": "Cronaro: Пътуване във времето",
+   "ru": "Cronaro: Сквозь время",
+   "uk": "Cronaro: Пригода крізь час",
+   "ar": "Cronaro: مغامرة عبر الزمن",
+   "te": "Cronaro: కాలంలో సాహసం",
+   "bs": "Cronaro: Avantura kroz vrijeme",
+   "ee": "Cronaro: Mɔzɔzɔ le ɣeyiɣi me",
+   "hy": "Cronaro: Արկած ժամանակի մեջ",
+   "ka": "Cronaro: თავგადასავალი დროში",
+   "mg": "Cronaro: Dia amin’ny fotoana",
+   "ny": "Cronaro: Ulendo wa Nthawi",
+   "rw": "Cronaro: Urugendo mu gihe",
+   "sq": "Cronaro: Aventurë në kohë"
+  },
   "01": {
    "pt": "Cronômetro Flutuante CometYard",
    "en": "Floating Stopwatch CometYard",
@@ -4368,6 +4415,215 @@ window.COMET={
     "selvaro-foto-6.jpg"
    ],
    "arte": "arte-30.jpg"
+  },
+  "17": {
+   "textos": {
+    "pt": [
+     "Viaje do futuro à época dos dinossauros e traga a sua família de volta.",
+     "A máquina do tempo explodiu e espalhou a sua família por duas épocas. Corra, pule, volte o tempo quando errar, vença oito chefões para ganhar o poder de cada um e leve todos para casa."
+    ],
+    "pt-PT": [
+     "Viaja do futuro à época dos dinossauros e traz a tua família de volta.",
+     "A máquina do tempo explodiu e espalhou a tua família por duas épocas. Corre, salta, volta atrás no tempo quando errares, vence oito chefes para ganhar o poder de cada um e leva todos para casa."
+    ],
+    "en": [
+     "Travel from the future to the age of dinosaurs and bring your family home.",
+     "The time machine has exploded and scattered your family across two ages. Run, jump, rewind time when you slip up, beat eight bosses to win each one’s power and take everyone home."
+    ],
+    "sw": [
+     "Safiri kutoka wakati ujao hadi enzi ya dinosaria na uirudishe familia yako nyumbani.",
+     "Mashine ya wakati ililipuka na kuitawanya familia yako katika enzi mbili. Kimbia, ruka, rudisha wakati nyuma unapokosea, washinde wakuu wanane ili upate nguvu ya kila mmoja, na uwarudishe wote nyumbani."
+    ],
+    "rw": [
+     "Genda uve mu gihe kizaza ugere mu gihe cya dinozoro, ugarure umuryango wawe mu rugo.",
+     "Imashini y’igihe yaraturitse itatanya umuryango wawe mu bihe bibiri. Iruka, simbuka, subiza igihe inyuma iyo wibeshye, tsinda abatware umunani uhabwe ubushobozi bwa buri wese, maze ucyure bose mu rugo."
+    ],
+    "mg": [
+     "Mandehana avy any amin’ny ho avy ka hatramin’ny andron’ny dinôzôro, ary ento mody ny fianakavianao.",
+     "Nipoaka ny milina mampandeha amin’ny fotoana ka niparitaka tamin’ny vanim-potoana roa ny fianakavianao. Mihazakazaha, mitsambikina, avereno ny fotoana rehefa diso ianao, reseo ny lehibe valo hahazoana ny herin’ny tsirairay, ary ento mody daholo izy ireo."
+    ],
+    "ny": [
+     "Yendani kuchokera m’tsogolo mpaka nthawi ya madinosaur ndipo bweretsani banja lanu kunyumba.",
+     "Makina a nthawi anaphulika ndipo anamwaza banja lanu m’nyengo ziwiri. Thamangani, dumphani, bwezerani nthawi m’mbuyo mukalakwitsa, gonjetsani akulu asanu ndi atatu kuti mupeze luso la aliyense, ndipo bweretsani onse kunyumba."
+    ],
+    "ee": [
+     "Zɔ mɔ tso etsɔme va ɖo dinosaurwo ƒe ɣeyiɣi me, eye nàkplɔ wò ƒomea va aƒee.",
+     "Ɣeyiɣimɔ̃a wó eye wòkaka wò ƒomea ɖe ɣeyiɣi eve me. Ƒu du, ti kpo, trɔ ɣeyiɣia yi megbe ne èda vo, ɖu amegã enyi dzi be nàxɔ ɖe sia ɖe ƒe ŋutete, eye nàkplɔ amesiame ayi aƒee."
+    ],
+    "he": [
+     "מהעתיד אל עידן הדינוזאורים: להחזיר את המשפחה הביתה.",
+     "מכונת הזמן התפוצצה ופיזרה את המשפחה שלך בין שתי תקופות. רצים, קופצים, מחזירים את הזמן לאחור כשמשהו משתבש, מנצחים שמונה בוסים כדי לזכות בכוח של כל אחד מהם ומביאים את כולם הביתה."
+    ],
+    "th": [
+     "เดินทางจากอนาคตสู่ยุคไดโนเสาร์ แล้วพาครอบครัวกลับบ้าน",
+     "เครื่องย้อนเวลาระเบิด ทำให้ครอบครัวของคุณกระจัดกระจายไปในสองยุค วิ่ง กระโดด ย้อนเวลาเมื่อพลาด เอาชนะบอสแปดตัวเพื่อรับพลังของแต่ละตัว แล้วพาทุกคนกลับบ้าน"
+    ],
+    "vi": [
+     "Du hành từ tương lai đến thời khủng long và đưa gia đình trở về nhà.",
+     "Cỗ máy thời gian phát nổ khiến gia đình bạn lạc vào hai thời đại. Hãy chạy, nhảy, tua ngược thời gian khi lỡ sai, đánh bại tám trùm để nhận sức mạnh của từng trùm và đưa mọi người về nhà."
+    ],
+    "ms": [
+     "Mengembara dari masa depan ke zaman dinosaur dan bawa keluarga anda pulang.",
+     "Mesin masa meletup dan keluarga anda terpisah ke dua zaman. Lari, lompat, undurkan masa apabila tersilap, kalahkan lapan bos untuk mendapat kuasa setiap satu dan bawa semua orang pulang."
+    ],
+    "fil": [
+     "Maglakbay mula sa hinaharap hanggang sa panahon ng mga dinosaur at iuwi ang pamilya mo.",
+     "Sumabog ang time machine at nagkahiwa-hiwalay ang pamilya mo sa dalawang panahon. Tumakbo, tumalon, ibalik ang oras kapag nagkamali, talunin ang walong boss para makuha ang power ng bawat isa at iuwi ang lahat."
+    ],
+    "bn": [
+     "ভবিষ্যৎ থেকে ডাইনোসরের যুগে যাও আর পরিবারকে বাড়ি ফিরিয়ে আনো।",
+     "টাইম মেশিন ফেটে গিয়ে তোমার পরিবারকে দুই যুগে ছড়িয়ে দিয়েছে। দৌড়াও, লাফাও, ভুল হলে সময় পিছিয়ে নাও, আটজন বসকে হারিয়ে প্রত্যেকের পাওয়ার জিতে নাও আর সবাইকে বাড়ি নিয়ে যাও।"
+    ],
+    "fa": [
+     "از آینده تا عصر دایناسورها سفر کن و خانواده‌ات را به خانه برگردان.",
+     "ماشین زمان منفجر شد و خانواده‌ات را در دو دوره پراکنده کرد. بدو، بپر، وقتی اشتباه کردی زمان را به عقب برگردان، هشت حریف بزرگ را شکست بده تا قدرت هر کدام را به دست بیاوری و همه را به خانه برسان."
+    ],
+    "ur": [
+     "مستقبل سے ڈائنوسار کے دور تک سفر کریں اور اپنے خاندان کو گھر واپس لائیں۔",
+     "ٹائم مشین پھٹ گئی اور آپ کا خاندان دو زمانوں میں بکھر گیا۔ دوڑیں، کودیں، غلطی ہو تو وقت کو پیچھے لے جائیں، آٹھ باس ہرا کر ہر ایک کی پاور حاصل کریں اور سب کو گھر لے جائیں۔"
+    ],
+    "ta": [
+     "எதிர்காலத்திலிருந்து டைனோசர் காலத்துக்குப் பயணித்து, குடும்பத்தை வீட்டுக்கு அழைத்து வாருங்கள்.",
+     "கால இயந்திரம் வெடித்து, உங்கள் குடும்பம் இரண்டு காலங்களில் சிதறிவிட்டது. ஓடுங்கள், தாவுங்கள், தவறினால் காலத்தைப் பின்னோக்கித் திருப்புங்கள், எட்டு பாஸ்களை வென்று ஒவ்வொருவரின் பவரையும் பெற்று, அனைவரையும் வீட்டுக்கு அழைத்துச் செல்லுங்கள்."
+    ],
+    "es": [
+     "Viaja del futuro a la era de los dinosaurios y trae a tu familia de vuelta.",
+     "La máquina del tiempo explotó y dispersó a tu familia por dos épocas. Corre, salta, retrocede el tiempo cuando falles, vence a ocho jefes para ganar el poder de cada uno y lleva a todos a casa."
+    ],
+    "fr": [
+     "Voyage du futur au temps des dinosaures et ramène ta famille à la maison.",
+     "La machine à voyager dans le temps a explosé et a dispersé ta famille entre deux époques. Cours, saute, remonte le temps quand tu te trompes, bats huit boss pour gagner le pouvoir de chacun et ramène tout le monde à la maison."
+    ],
+    "de": [
+     "Reise von der Zukunft in die Zeit der Dinosaurier und hol deine Familie zurück.",
+     "Die Zeitmaschine ist explodiert und hat deine Familie über zwei Zeitalter verstreut. Laufe, springe, spul die Zeit zurück, wenn etwas schiefgeht, besiege acht Bosse, um ihre Kräfte zu bekommen, und bring alle nach Hause."
+    ],
+    "it": [
+     "Viaggia dal futuro all’era dei dinosauri e riporta a casa la tua famiglia.",
+     "La macchina del tempo è esplosa e ha disperso la tua famiglia in due epoche. Corri, salta, riavvolgi il tempo quando sbagli, batti otto boss per ottenere il potere di ciascuno e riporta tutti a casa."
+    ],
+    "nl": [
+     "Reis van de toekomst naar de tijd van de dinosaurussen en haal je familie terug.",
+     "De tijdmachine is ontploft en heeft je familie over twee tijdperken verspreid. Ren, spring, spoel de tijd terug als het misgaat, versla acht eindbazen om de kracht van elk van hen te krijgen en breng iedereen thuis."
+    ],
+    "ca": [
+     "Viatja del futur a l’època dels dinosaures i torna la teva família a casa.",
+     "La màquina del temps ha explotat i ha escampat la teva família per dues èpoques. Corre, salta, fes enrere el temps quan t’equivoquis, venç vuit caps per guanyar el poder de cadascun i porta tothom a casa."
+    ],
+    "pl": [
+     "Podróżuj z przyszłości do ery dinozaurów i sprowadź rodzinę do domu.",
+     "Wehikuł czasu wybuchł i rozrzucił twoją rodzinę po dwóch epokach. Biegaj, skacz, cofaj czas, gdy coś pójdzie nie tak, pokonaj ośmiu bossów, by zdobyć moc każdego z nich, i zabierz wszystkich do domu."
+    ],
+    "cs": [
+     "Cestuj z budoucnosti do doby dinosaurů a přiveď svou rodinu domů.",
+     "Stroj času vybuchl a rozptýlil tvou rodinu do dvou dob. Běhej, skákej, vrať čas, když se něco nepovede, poraz osm bossů, získej schopnost každého z nich a odveď všechny domů."
+    ],
+    "sk": [
+     "Cestuj z budúcnosti do čias dinosaurov a priveď svoju rodinu domov.",
+     "Stroj času vybuchol a rozptýlil tvoju rodinu do dvoch dôb. Behaj, skáč, vráť čas, keď sa niečo nepodarí, poraz osem bossov, získaj schopnosť každého z nich a odveď všetkých domov."
+    ],
+    "sv": [
+     "Res från framtiden till dinosauriernas tid och hämta hem din familj.",
+     "Tidsmaskinen har exploderat och spridit din familj över två tidsåldrar. Spring, hoppa, spola tillbaka tiden när det går fel, besegra åtta bossar för att få deras krafter och ta med alla hem."
+    ],
+    "fi": [
+     "Matkaa tulevaisuudesta dinosaurusten aikaan ja tuo perheesi kotiin.",
+     "Aikakone räjähti ja hajotti perheesi kahteen aikakauteen. Juokse, hyppää, kelaa aikaa taaksepäin, kun jokin menee pieleen, voita kahdeksan pomoa saadaksesi niiden voimat ja vie kaikki kotiin."
+    ],
+    "nb": [
+     "Reis fra framtiden til dinosaurenes tid og hent familien din hjem.",
+     "Tidsmaskinen har eksplodert og spredt familien din over to tidsaldre. Løp, hopp, spol tiden tilbake når noe går galt, slå åtte bosser for å få kreftene deres og ta med alle hjem."
+    ],
+    "ro": [
+     "Călătorește din viitor în era dinozaurilor și adu-ți familia acasă.",
+     "Mașina timpului a explodat și ți-a împrăștiat familia în două epoci. Aleargă, sari, dă timpul înapoi când greșești, învinge opt șefi ca să câștigi puterea fiecăruia și du-i pe toți acasă."
+    ],
+    "lt": [
+     "Keliauk iš ateities į dinozaurų laikus ir parvesk savo šeimą namo.",
+     "Laiko mašina sprogo ir išblaškė tavo šeimą po dvi epochas. Bėk, šok, atsuk laiką atgal, kai suklysti, nugalėk aštuonis bosus, kad gautum kiekvieno galią, ir parvesk visus namo."
+    ],
+    "el": [
+     "Ταξίδεψε από το μέλλον στην εποχή των δεινοσαύρων και φέρε πίσω την οικογένειά σου.",
+     "Η χρονομηχανή εξερράγη και σκόρπισε την οικογένειά σου σε δύο εποχές. Τρέξε, πήδα, γύρνα τον χρόνο πίσω όταν κάνεις λάθος, νίκησε οκτώ αρχηγούς για να κερδίσεις τη δύναμη του καθενός και πήγαινέ τους όλους σπίτι."
+    ],
+    "tr": [
+     "Gelecekten dinozorlar çağına yolculuk et ve aileni eve geri getir.",
+     "Zaman makinesi patladı ve aileni iki çağa dağıttı. Koş, zıpla, hata yapınca zamanı geri sar, sekiz büyük düşmanı yenip her birinin gücünü kazan ve herkesi eve götür."
+    ],
+    "hi": [
+     "भविष्य से डायनासोर के युग तक जाएँ और अपने परिवार को घर वापस लाएँ।",
+     "टाइम मशीन में धमाका हुआ और आपका परिवार दो युगों में बिखर गया। दौड़ें, कूदें, चूक होने पर समय को पीछे ले जाएँ, आठ बॉस को हराकर हर एक की शक्ति पाएँ और सबको घर ले जाएँ।"
+    ],
+    "zh-Hans": [
+     "从未来穿越到恐龙时代，把家人带回家。",
+     "时光机爆炸了，你的家人散落在两个时代。奔跑、跳跃，失误时让时间倒流，打败八个首领，获得它们各自的能力，把大家都带回家。"
+    ],
+    "zh-Hant": [
+     "從未來穿越到恐龍時代，把家人帶回家。",
+     "時光機爆炸了，你的家人散落在兩個時代。奔跑、跳躍，失誤時讓時間倒流，打敗八個頭目，獲得它們各自的能力，把大家都帶回家。"
+    ],
+    "ja": [
+     "未来と恐竜の時代を旅して、家族を連れ戻そう。",
+     "タイムマシンが爆発し、家族が2つの時代に散らばってしまいました。走って、跳んで、失敗したら時間を巻き戻し、8体のボスを倒してそれぞれのパワーを手に入れ、みんなを家に連れて帰りましょう。"
+    ],
+    "ko": [
+     "미래와 공룡 시대를 오가며 가족을 집으로 데려오세요.",
+     "타임머신이 폭발해 가족이 두 시대로 흩어졌어요. 달리고, 뛰고, 실수하면 시간을 되감으며, 보스 여덟을 이겨 저마다의 힘을 얻고 모두를 집으로 데려가세요."
+    ],
+    "id": [
+     "Jelajahi masa depan hingga zaman dinosaurus dan bawa keluargamu pulang.",
+     "Mesin waktu meledak dan keluargamu terpencar di dua zaman. Lari, lompat, putar balik waktu saat salah langkah, kalahkan delapan bos untuk mendapatkan kekuatan masing-masing, dan bawa semuanya pulang."
+    ],
+    "bs": [
+     "Putuj iz budućnosti u doba dinosaura i vrati svoju porodicu kući.",
+     "Vremeplov je eksplodirao i rasuo tvoju porodicu po dva doba. Trči, skači, vrati vrijeme kad pogriješiš, pobijedi osam šefova da dobiješ moć svakog od njih i povedi sve kući."
+    ],
+    "sq": [
+     "Udhëto nga e ardhmja në kohën e dinosaurëve dhe ktheje familjen në shtëpi.",
+     "Makina e kohës shpërtheu dhe e shpërndau familjen tënde në dy epoka. Vrapo, kërce, ktheje kohën pas kur gabon, mund tetë shefa për të fituar fuqinë e secilit dhe çoji të gjithë në shtëpi."
+    ],
+    "sr": [
+     "Путуј из будућности у доба диносауруса и врати своју породицу кући.",
+     "Времеплов је експлодирао и расуо твоју породицу по два доба. Трчи, скачи, врати време кад погрешиш, победи осам главних противника да добијеш моћ сваког од њих и поведи све кући."
+    ],
+    "bg": [
+     "Пътувай от бъдещето до ерата на динозаврите и върни семейството си у дома.",
+     "Машината на времето избухна и разпръсна семейството ти в две епохи. Тичай, скачай, връщай времето назад, когато сгрешиш, победи осем шефа, за да спечелиш силата на всеки, и заведи всички у дома."
+    ],
+    "ru": [
+     "Путешествуй из будущего в эпоху динозавров и верни свою семью домой.",
+     "Машина времени взорвалась и разбросала твою семью по двум эпохам. Беги, прыгай, отматывай время назад после ошибки, победи восемь боссов, чтобы получить силу каждого, и отведи всех домой."
+    ],
+    "uk": [
+     "Подорожуй з майбутнього до епохи динозаврів і поверни родину додому.",
+     "Машина часу вибухнула й розкидала твою родину по двох епохах. Біжи, стрибай, відмотуй час назад після помилки, переможи вісьмох босів, щоб здобути силу кожного, і відведи всіх додому."
+    ],
+    "hy": [
+     "Ճամփորդիր ապագայից դեպի դինոզավրերի դարաշրջան և ընտանիքդ տուն բեր։",
+     "Ժամանակի մեքենան պայթեց և ընտանիքդ ցրեց երկու դարաշրջաններով։ Վազիր, ցատկիր, սխալվելիս հետ տուր ժամանակը, հաղթիր ութ գլխավորներին, ստացիր ամեն մեկի ուժը և բոլորին տուն տար։"
+    ],
+    "ar": [
+     "سافر من المستقبل إلى عصر الديناصورات وأعد عائلتك إلى البيت.",
+     "انفجرت آلة الزمن وتفرّقت عائلتك بين عصرين. اركض واقفز وأعد الزمن إلى الوراء عندما تخطئ، واهزم ثمانية زعماء لتكسب قدرة كل واحد منهم، وأعد الجميع إلى البيت."
+    ],
+    "te": [
+     "భవిష్యత్తు నుంచి డైనోసార్ల కాలానికి వెళ్లి మీ కుటుంబాన్ని ఇంటికి తీసుకురండి.",
+     "టైమ్ మెషిన్ పేలిపోయి మీ కుటుంబం రెండు కాలాల్లో చెల్లాచెదురైంది. పరిగెత్తండి, దూకండి, పొరపాటు జరిగితే కాలాన్ని వెనక్కి తిప్పండి, ఎనిమిది మంది బాస్‌లను ఓడించి ఒక్కొక్కరి పవర్‌ను పొందండి, అందరినీ ఇంటికి చేర్చండి."
+    ],
+    "ka": [
+     "იმოგზაურე მომავლიდან დინოზავრების ეპოქაში და ოჯახი სახლში დააბრუნე.",
+     "დროის მანქანა აფეთქდა და შენი ოჯახი ორ ეპოქაში გაფანტა. ირბინე, იხტუნე, შეცდომისას დრო უკან დააბრუნე, დაამარცხე რვა ბოსი, რომ თითოეულის ძალა მოიპოვო, და ყველა სახლში წაიყვანე."
+    ]
+   },
+   "fotos": [
+    "cronaro-foto-1.jpg",
+    "cronaro-foto-2.jpg",
+    "cronaro-foto-3.jpg",
+    "cronaro-foto-4.jpg",
+    "cronaro-foto-5.jpg",
+    "cronaro-foto-6.jpg"
+   ],
+   "arte": "arte-50.jpg"
   }
  }
 };
