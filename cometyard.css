@@ -166,7 +166,10 @@ html:is(:lang(ta),:lang(ny),:lang(rw),:lang(mg)) .intro h1{font-size:clamp(2.6re
 @media(prefers-reduced-motion:reduce){*,*::after,*::before{transition:none!important;scroll-behavior:auto!important}}
 
 .info h2 a,.bottom a,.strip .ask a,.details .ask a{display:inline-block;padding-block:.3rem}
-html:is(:lang(ja),:lang(ko),:lang(zh)) :is(h1,h2,h3),html:lang(ko) p{word-break:keep-all}
+html:is(:lang(ja),:lang(ko),:lang(zh)) :is(h1,h2,h3){word-break:keep-all}
+/* quebra de linha entre palavras, e não no meio delas, também nos parágrafos */
+html:lang(ko) body{word-break:keep-all}
+html:lang(ja) body{word-break:auto-phrase;line-break:strict}
 @media(max-width:360px){.details h1{font-size:1.72rem}html:lang(ta) .intro h1,html:lang(ta) .intro h1 span{font-size:2rem}}
 
 /* fotos do jogo, na página do produto */

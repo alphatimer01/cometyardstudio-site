@@ -111,6 +111,11 @@ window.COMET={
    "basquete-treinador"
   ],
   [
+   "11",
+   "Superpowers Basquete",
+   "superpowers-basquete"
+  ],
+  [
    "13",
    "Girocéu",
    "giroceu"
@@ -3379,6 +3384,49 @@ window.COMET={
    "zh-Hant": "籃球教練 CometYard",
    "ko": "농구 감독 CometYard"
   },
+  "11": {
+   "pt": "Superpowers Basquete",
+   "pt-PT": "Superpowers Basquetebol",
+   "id": "Superpowers Bola Basket",
+   "bs": "Superpowers Košarka",
+   "ca": "Superpowers Bàsquet",
+   "cs": "Superpowers Basketbal",
+   "ny": "Superpowers Basketball",
+   "de": "Superpowers Basketball",
+   "en": "Superpowers Basketball",
+   "en-GB": "Superpowers Basketball",
+   "es": "Superpowers Baloncesto",
+   "ee": "Superpowers Basketball",
+   "fr": "Superpowers Basket",
+   "rw": "Superpowers Basketball",
+   "it": "Superpowers Basket",
+   "sw": "Superpowers Kikapu",
+   "lt": "Superpowers Krepšinis",
+   "mg": "Superpowers Basikety",
+   "nl": "Superpowers Basketbal",
+   "nb": "Superpowers Basketball",
+   "pl": "Superpowers Koszykówka",
+   "ro": "Superpowers Baschet",
+   "sq": "Superpowers Basketboll",
+   "sk": "Superpowers Basketbal",
+   "sr": "Superpowers Košarka",
+   "fi": "Superpowers Koripallo",
+   "sv": "Superpowers Basket",
+   "tr": "Superpowers Basketbol",
+   "el": "Superpowers Μπάσκετ",
+   "bg": "Superpowers Баскетбол",
+   "ru": "Superpowers Баскетбол",
+   "uk": "Superpowers Баскетбол",
+   "hy": "Superpowers Բասկետբոլ",
+   "ar": "Superpowers كرة السلة",
+   "hi": "Superpowers बास्केटबॉल",
+   "te": "Superpowers బాస్కెట్‌బాల్",
+   "ka": "Superpowers კალათბურთი",
+   "ja": "Superpowers バスケットボール",
+   "zh-Hans": "Superpowers 篮球",
+   "zh-Hant": "Superpowers 籃球",
+   "ko": "Superpowers 농구"
+  },
   "13": {
    "pt": "Girocéu",
    "pt-PT": "Girocéu",
@@ -3903,6 +3951,215 @@ window.COMET={
   "google": "https://play.google.com/store/apps/details?id=br.dornelles.alphacronometro"
  },
  "more": {
+  "11": {
+   "textos": {
+    "pt": [
+     "Basquete em que cada equipe tem um superpoder: fogo, gelo, raio e muito mais.",
+     "Um cometa passou perto da Terra e carregou de energia os tênis e a bola de cada equipe. Escolha a equipe pelo poder, jogue partidas rápidas e temporadas inteiras ou crie o seu atleta e faça carreira."
+    ],
+    "pt-PT": [
+     "Basquetebol em que cada equipa tem um superpoder: fogo, gelo, raio e muito mais.",
+     "Um cometa passou perto da Terra e carregou de energia as sapatilhas e a bola de cada equipa. Escolhe a equipa pelo poder, joga partidas rápidas e épocas inteiras ou cria o teu jogador e faz carreira."
+    ],
+    "en": [
+     "Basketball where every team has its own superpower: fire, ice, lightning and more.",
+     "A comet passed close to Earth and charged every team’s shoes and ball with energy. Pick your team by its power, play quick games and full seasons, or create your own player and build a career."
+    ],
+    "sw": [
+     "Mpira wa kikapu ambapo kila timu ina nguvu kuu yake: moto, barafu, radi na nyingine nyingi.",
+     "Nyota yenye mkia ilipita karibu na Dunia na kujaza nishati viatu na mpira wa kila timu. Chagua timu kwa nguvu yake, cheza mechi za haraka na misimu mizima, au unda mchezaji wako na uanze safari yake."
+    ],
+    "rw": [
+     "Basketball aho buri kipe ifite imbaraga zayo zidasanzwe: umuriro, urubura, inkuba n’izindi.",
+     "Inyenyeri ifite umurizo yanyuze hafi y’Isi yuzuza ingufu inkweto n’umupira bya buri kipe. Hitamo ikipe ukurikije imbaraga zayo, ukine imikino yihuse na shampiyona yose, cyangwa ureme umukinnyi wawe utangire urugendo rwe."
+    ],
+    "mg": [
+     "Baskety izay ananan’ny ekipa tsirairay ny hery goavany: afo, ranomandry, varatra sy ny maro hafa.",
+     "Nisy kintana misy rambony nandalo akaikin’ny Tany ka nameno angovo ny kiraro sy ny baolin’ny ekipa tsirairay. Fidio ny ekipa araka ny heriny, milalaova lalao haingana sy taom-pilalaovana iray manontolo, na mamoròna ny mpilalaonao ary atombohy ny lalany."
+    ],
+    "ny": [
+     "Basketball yomwe timu iliyonse ili ndi mphamvu yake yapadera: moto, ayezi, mphezi ndi zina zambiri.",
+     "Nyenyezi yamchira inadutsa pafupi ndi Dziko Lapansi ndipo inadzaza mphamvu nsapato ndi mpira wa timu iliyonse. Sankhani timu potengera mphamvu yake, sewerani masewera achangu ndi nyengo yathunthu, kapena pangani wosewera wanu ndi kuyamba ulendo wake."
+    ],
+    "ee": [
+     "Basketball si me ŋusẽ tɔxɛ le ƒuƒoƒo ɖe sia ɖe si: dzo, tsikpe, dzikedzo kple bubuwo.",
+     "Ɣletivi asikela aɖe to Anyigba gbɔ eye wòde ŋusẽ ƒuƒoƒo ɖe sia ɖe ƒe afɔkpa kple bɔl me. Tia ƒuƒoƒo le eƒe ŋusẽ nu, ƒo fefe kabakabawo kple fefeɣi bliboa, alo wɔ wò ŋutɔ wò fefewɔla eye nàdze eƒe dɔwɔwɔ gɔme."
+    ],
+    "he": [
+     "כדורסל שבו לכל קבוצה יש כוח־על משלה: אש, קרח, ברק ועוד.",
+     "כוכב שביט חלף קרוב לכדור הארץ וטען באנרגיה את הנעליים והכדור של כל קבוצה. בחרו קבוצה לפי הכוח שלה, שחקו משחקים מהירים ועונות שלמות, או צרו שחקן משלכם ובנו לו קריירה."
+    ],
+    "th": [
+     "บาสเกตบอลที่ทุกทีมมีพลังพิเศษเป็นของตัวเอง ทั้งไฟ น้ำแข็ง สายฟ้า และอีกมากมาย",
+     "ดาวหางดวงหนึ่งโคจรผ่านใกล้โลกและเติมพลังงานให้รองเท้าและลูกบาสของทุกทีม เลือกทีมจากพลังที่ชอบ เล่นเกมด่วนหรือเล่นเต็มฤดูกาล หรือสร้างผู้เล่นของคุณเองแล้วปั้นเส้นทางอาชีพ"
+    ],
+    "vi": [
+     "Bóng rổ nơi mỗi đội có một siêu năng lực riêng: lửa, băng, tia sét và nhiều hơn nữa.",
+     "Một ngôi sao chổi bay ngang gần Trái Đất và nạp năng lượng cho giày và bóng của mọi đội. Chọn đội theo năng lực, chơi trận nhanh và trọn mùa giải, hoặc tạo cầu thủ của riêng bạn và gây dựng sự nghiệp."
+    ],
+    "ms": [
+     "Bola keranjang dengan kuasa luar biasa bagi setiap pasukan: api, ais, kilat dan banyak lagi.",
+     "Sebuah komet melintas dekat dengan Bumi lalu mengecas kasut dan bola setiap pasukan dengan tenaga. Pilih pasukan mengikut kuasanya, main perlawanan pantas dan musim penuh, atau cipta pemain anda sendiri dan bina kerjayanya."
+    ],
+    "fil": [
+     "Basketball kung saan may sariling superpower ang bawat koponan: apoy, yelo, kidlat at marami pa.",
+     "Isang kometa ang dumaan malapit sa Daigdig at pinuno ng enerhiya ang sapatos at bola ng bawat koponan. Pumili ng koponan ayon sa kapangyarihan nito, maglaro ng mabibilis na laban at buong season, o gumawa ng sarili mong manlalaro at buuin ang karera niya."
+    ],
+    "bn": [
+     "এমন বাস্কেটবল, যেখানে প্রতিটি দলের আছে নিজস্ব সুপারপাওয়ার: আগুন, বরফ, বিদ্যুৎ ও আরও অনেক কিছু।",
+     "একটি ধূমকেতু পৃথিবীর কাছ দিয়ে গিয়ে প্রতিটি দলের জুতা আর বল শক্তিতে ভরে দিয়েছে। শক্তি দেখে দল বেছে নিন, ঝটপট ম্যাচ আর পুরো মৌসুম খেলুন, কিংবা নিজের খেলোয়াড় তৈরি করে তার ক্যারিয়ার গড়ুন।"
+    ],
+    "fa": [
+     "بسکتبالی که در آن هر تیم ابرنیروی خودش را دارد: آتش، یخ، آذرخش و بسیاری دیگر.",
+     "دنباله‌داری از نزدیکی زمین گذشت و کفش‌ها و توپ هر تیم را پر از انرژی کرد. تیم را از روی نیرویش انتخاب کنید، بازی‌های سریع و فصل کامل را بازی کنید، یا بازیکن خودتان را بسازید و او را در مسیر حرفه‌ای پیش ببرید."
+    ],
+    "ur": [
+     "ایسا باسکٹ بال جس میں ہر ٹیم کی اپنی سپر پاور ہے: آگ، برف، بجلی اور بہت کچھ۔",
+     "ایک دم دار ستارہ زمین کے قریب سے گزرا اور ہر ٹیم کے جوتوں اور گیند میں توانائی بھر گیا۔ طاقت دیکھ کر ٹیم چنیں، فوری میچ اور پورا سیزن کھیلیں، یا اپنا کھلاڑی بنا کر اس کا کیریئر آگے بڑھائیں۔"
+    ],
+    "ta": [
+     "ஒவ்வொரு அணிக்கும் தனி அதிசக்தி உள்ள கூடைப்பந்து: நெருப்பு, பனி, மின்னல், இன்னும் பல.",
+     "ஒரு வால்நட்சத்திரம் பூமிக்கு அருகே கடந்து சென்று, ஒவ்வொரு அணியின் காலணிகளிலும் பந்திலும் ஆற்றலை நிரப்பியது. சக்தியைப் பார்த்து அணியைத் தேர்ந்தெடுங்கள். விரைவு ஆட்டங்களும் முழுப் பருவமும் ஆடுங்கள், அல்லது உங்கள் வீரரை உருவாக்கி அவரை வளர்த்தெடுங்கள்."
+    ],
+    "es": [
+     "Baloncesto en el que cada equipo tiene su superpoder: fuego, hielo, rayo y mucho más.",
+     "Un cometa pasó cerca de la Tierra y cargó de energía las zapatillas y el balón de cada equipo. Elige el equipo por su poder, juega partidos rápidos y temporadas completas, o crea a tu jugador y haz carrera."
+    ],
+    "fr": [
+     "Du basket où chaque équipe a son superpouvoir : feu, glace, foudre et bien d’autres.",
+     "Une comète est passée près de la Terre et a chargé d’énergie les baskets et le ballon de chaque équipe. Choisissez l’équipe selon son pouvoir, jouez des matchs rapides et des saisons complètes, ou créez votre joueur et lancez sa carrière."
+    ],
+    "de": [
+     "Basketball, bei dem jedes Team seine eigene Superkraft hat: Feuer, Eis, Blitz und mehr.",
+     "Ein Komet flog nah an der Erde vorbei und lud Schuhe und Ball jedes Teams mit Energie auf. Wähle dein Team nach seiner Kraft, spiel schnelle Partien und ganze Saisons oder erstelle deinen eigenen Spieler und starte seine Karriere."
+    ],
+    "it": [
+     "Basket in cui ogni squadra ha il suo superpotere: fuoco, ghiaccio, fulmine e molto altro.",
+     "Una cometa è passata vicino alla Terra e ha caricato di energia le scarpe e la palla di ogni squadra. Scegli la squadra dal suo potere, gioca partite rapide e stagioni intere, oppure crea il tuo giocatore e costruisci la sua carriera."
+    ],
+    "nl": [
+     "Basketbal waarin elk team zijn eigen superkracht heeft: vuur, ijs, bliksem en meer.",
+     "Een komeet kwam dicht langs de aarde en laadde de schoenen en de bal van elk team op met energie. Kies je team op kracht, speel snelle wedstrijden en hele seizoenen, of maak je eigen speler en bouw aan zijn carrière."
+    ],
+    "ca": [
+     "Bàsquet en què cada equip té el seu superpoder: foc, gel, llamp i molt més.",
+     "Un cometa va passar a prop de la Terra i va carregar d’energia les sabatilles i la pilota de cada equip. Tria l’equip pel seu poder, juga partits ràpids i temporades senceres, o crea el teu jugador i fes carrera."
+    ],
+    "pl": [
+     "Koszykówka, w której każda drużyna ma własną supermoc: ogień, lód, błyskawicę i nie tylko.",
+     "Kometa przeleciała blisko Ziemi i naładowała energią buty i piłkę każdej drużyny. Wybierz drużynę według mocy, graj szybkie mecze i całe sezony albo stwórz własnego zawodnika i rozwijaj jego karierę."
+    ],
+    "cs": [
+     "Basketbal, kde má každý tým vlastní superschopnost: oheň, led, blesk a mnoho dalších.",
+     "Kometa proletěla blízko Země a nabila energií boty i míč každého týmu. Vyber tým podle schopnosti, hraj rychlé zápasy i celé sezony, nebo si vytvoř vlastního hráče a buduj jeho kariéru."
+    ],
+    "sk": [
+     "Basketbal, kde má každý tím vlastnú superschopnosť: oheň, ľad, blesk a mnoho ďalších.",
+     "Kométa preletela blízko Zeme a nabila energiou topánky aj loptu každého tímu. Vyber tím podľa schopnosti, hraj rýchle zápasy aj celé sezóny, alebo si vytvor vlastného hráča a buduj jeho kariéru."
+    ],
+    "sv": [
+     "Basket där varje lag har sin egen superkraft: eld, is, blixt och mycket mer.",
+     "En komet passerade nära jorden och laddade varje lags skor och boll med energi. Välj lag efter kraft, spela snabbmatcher och hela säsonger, eller skapa din egen spelare och bygg en karriär."
+    ],
+    "fi": [
+     "Koripalloa, jossa joka joukkueella on oma supervoimansa: tuli, jää, salama ja paljon muuta.",
+     "Komeetta ohitti Maan läheltä ja latasi joka joukkueen kengät ja pallon energialla. Valitse joukkue voiman mukaan, pelaa pikapelejä ja kokonaisia kausia tai luo oma pelaajasi ja rakenna hänelle ura."
+    ],
+    "nb": [
+     "Basketball der hvert lag har sin egen superkraft: ild, is, lyn og mye mer.",
+     "En komet passerte nær jorden og ladet skoene og ballen til hvert lag med energi. Velg lag etter kraft, spill hurtigkamper og hele sesonger, eller lag din egen spiller og bygg en karriere."
+    ],
+    "ro": [
+     "Baschet în care fiecare echipă are propria superputere: foc, gheață, fulger și multe altele.",
+     "O cometă a trecut aproape de Pământ și a încărcat cu energie pantofii și mingea fiecărei echipe. Alege echipa după putere, joacă meciuri rapide și sezoane întregi sau creează-ți propriul jucător și construiește-i cariera."
+    ],
+    "lt": [
+     "Krepšinis, kuriame kiekviena komanda turi savo supergalią: ugnį, ledą, žaibą ir dar daugiau.",
+     "Kometa praskriejo arti Žemės ir įkrovė energija kiekvienos komandos batelius ir kamuolį. Rinkis komandą pagal galią, žaisk greitas rungtynes ir visus sezonus arba sukurk savo žaidėją ir kurk jo karjerą."
+    ],
+    "el": [
+     "Μπάσκετ όπου κάθε ομάδα έχει τη δική της υπερδύναμη: φωτιά, πάγος, κεραυνός και πολλά ακόμη.",
+     "Ένας κομήτης πέρασε κοντά στη Γη και φόρτισε με ενέργεια τα παπούτσια και την μπάλα κάθε ομάδας. Διάλεξε ομάδα με βάση τη δύναμή της, παίξε γρήγορους αγώνες και ολόκληρες σεζόν ή φτιάξε τον δικό σου παίκτη και χτίσε την καριέρα του."
+    ],
+    "tr": [
+     "Her takımın kendi süper gücünün olduğu basketbol: ateş, buz, şimşek ve çok daha fazlası.",
+     "Bir kuyruklu yıldız Dünya’nın yakınından geçti ve her takımın ayakkabılarını ve topunu enerjiyle doldurdu. Takımını gücüne göre seç, hızlı maçlar ve tam sezonlar oyna ya da kendi oyuncunu yaratıp kariyerini kur."
+    ],
+    "hi": [
+     "ऐसा बास्केटबॉल जिसमें हर टीम की अपनी सुपरपावर है: आग, बर्फ़, बिजली और बहुत कुछ।",
+     "एक धूमकेतु पृथ्वी के पास से गुज़रा और हर टीम के जूतों और गेंद में ऊर्जा भर गया। शक्ति देखकर टीम चुनें, त्वरित मैच और पूरा सीज़न खेलें, या अपना खिलाड़ी बनाकर उसका करियर आगे बढ़ाएँ।"
+    ],
+    "zh-Hans": [
+     "每支球队都有专属超能力的篮球：烈火、寒冰、闪电，还有更多。",
+     "一颗彗星掠过地球，为每支球队的球鞋和篮球充满能量。依能力选择球队，打快速比赛和完整赛季，或打造自己的球员，开启职业生涯。"
+    ],
+    "zh-Hant": [
+     "每支球隊都有專屬超能力的籃球：烈火、寒冰、閃電，還有更多。",
+     "一顆彗星掠過地球，為每支球隊的球鞋和籃球充滿能量。依能力選擇球隊，打快速比賽和完整賽季，或打造自己的球員，展開職業生涯。"
+    ],
+    "ja": [
+     "炎、氷、稲妻など、チームごとに違うスーパーパワーで戦うバスケットボール。",
+     "彗星が地球の近くを通り、全チームのシューズとボールにエネルギーを与えました。パワーでチームを選び、クイックゲームやシーズンを戦ったり、自分の選手を作ってキャリアを歩んだりしましょう。"
+    ],
+    "ko": [
+     "팀마다 고유한 초능력이 있는 농구: 불, 얼음, 번개 등 다양한 힘을 만나 보세요.",
+     "혜성이 지구 가까이 지나가며 모든 팀의 신발과 공에 에너지를 채웠어요. 능력으로 팀을 고르고, 빠른 경기와 시즌을 즐기거나 나만의 선수를 만들어 커리어를 쌓아 보세요."
+    ],
+    "id": [
+     "Bola basket dengan kekuatan super khas tiap tim: api, es, petir, dan masih banyak lagi.",
+     "Sebuah komet lewat dekat Bumi dan mengisi sepatu serta bola setiap tim dengan energi. Pilih tim dari kekuatannya, mainkan laga cepat dan musim penuh, atau buat pemainmu sendiri dan bangun kariernya."
+    ],
+    "bs": [
+     "Košarka u kojoj svaki tim ima svoju supermoć: vatra, led, munja i još mnogo toga.",
+     "Kometa je prošla blizu Zemlje i napunila energijom patike i loptu svakog tima. Izaberi tim po moći, igraj brze utakmice i cijele sezone ili napravi svog igrača i gradi mu karijeru."
+    ],
+    "sq": [
+     "Basketboll ku çdo skuadër ka superfuqinë e vet: zjarr, akull, rrufe dhe shumë të tjera.",
+     "Një kometë kaloi pranë Tokës dhe mbushi me energji këpucët dhe topin e çdo skuadre. Zgjidh skuadrën sipas fuqisë, luaj ndeshje të shpejta dhe sezone të plota, ose krijo lojtarin tënd dhe ndërto karrierën e tij."
+    ],
+    "sr": [
+     "Кошарка у којој сваки тим има своју супермоћ: ватра, лед, муња и још много тога.",
+     "Комета је прошла близу Земље и напунила енергијом патике и лопту сваког тима. Изабери тим по моћи, играј брзе утакмице и целе сезоне или направи свог играча и гради му каријеру."
+    ],
+    "bg": [
+     "Баскетбол, в който всеки отбор има своя суперсила: огън, лед, мълния и още много.",
+     "Комета мина близо до Земята и зареди с енергия обувките и топката на всеки отбор. Избери отбор според силата, играй бързи мачове и цели сезони или създай свой играч и изгради кариерата му."
+    ],
+    "ru": [
+     "Баскетбол, где у каждой команды своя суперсила: огонь, лёд, молния и многое другое.",
+     "Комета прошла рядом с Землёй и зарядила энергией кроссовки и мяч каждой команды. Выбери команду по силе, играй быстрые матчи и целые сезоны или создай своего игрока и построй его карьеру."
+    ],
+    "uk": [
+     "Баскетбол, у якому кожна команда має власну суперсилу: вогонь, лід, блискавка та багато іншого.",
+     "Комета пройшла поруч із Землею й зарядила енергією кросівки та м’яч кожної команди. Обери команду за силою, грай швидкі матчі й цілі сезони або створи свого гравця та побудуй його кар’єру."
+    ],
+    "hy": [
+     "Բասկետբոլ, որտեղ ամեն թիմ ունի իր գերուժը՝ կրակ, սառույց, կայծակ և շատ ավելին։",
+     "Մի գիսաստղ անցավ Երկրի մոտով և էներգիայով լիցքավորեց բոլոր թիմերի կոշիկներն ու գնդակը։ Ընտրիր թիմն ըստ ուժի, խաղա արագ խաղեր և ամբողջական մրցաշրջաններ կամ ստեղծիր քո խաղացողին և կառուցիր նրա կարիերան։"
+    ],
+    "ar": [
+     "كرة سلة لكل فريق فيها قدرته الخارقة: النار والجليد والبرق وغيرها الكثير.",
+     "مرّ مذنّب قرب الأرض وشحن أحذية كل فريق وكرته بالطاقة. اختر فريقك حسب قدرته، والعب مباريات سريعة ومواسم كاملة، أو أنشئ لاعبك وابنِ مسيرته."
+    ],
+    "te": [
+     "ప్రతి జట్టుకూ సొంత సూపర్ పవర్ ఉన్న బాస్కెట్‌బాల్: నిప్పు, మంచు, మెరుపు, ఇంకా ఎన్నో.",
+     "ఒక తోకచుక్క భూమికి దగ్గరగా వెళ్లి ప్రతి జట్టు బూట్లను, బంతిని శక్తితో నింపింది. శక్తిని బట్టి జట్టును ఎంచుకోండి, త్వరిత మ్యాచ్‌లు, పూర్తి సీజన్లు ఆడండి, లేదా మీ సొంత ఆటగాడిని తయారు చేసి అతని కెరీర్‌ను నిర్మించండి."
+    ],
+    "ka": [
+     "კალათბურთი, სადაც ყველა გუნდს თავისი სუპერძალა აქვს: ცეცხლი, ყინული, ელვა და კიდევ ბევრი სხვა.",
+     "კომეტამ დედამიწასთან ახლოს ჩაიარა და ყველა გუნდის ფეხსაცმელი და ბურთი ენერგიით დამუხტა. აირჩიე გუნდი ძალის მიხედვით, ითამაშე სწრაფი მატჩები და სრული სეზონები, ან შექმენი შენი მოთამაშე და ააწყვე მისი კარიერა."
+    ]
+   },
+   "fotos": [
+    "superpowers-foto-1.jpg",
+    "superpowers-foto-2.jpg",
+    "superpowers-foto-3.jpg",
+    "superpowers-foto-4.jpg",
+    "superpowers-foto-5.jpg",
+    "superpowers-foto-6.jpg"
+   ],
+   "arte": "arte-40.jpg"
+  },
   "16": {
    "textos": {
     "pt": [

@@ -3,7 +3,7 @@ function render(D,slug,language,locked,filter) {
   const key=aliases[language]||language, t=key==='en-GB'?english:copy[key], n=company[key]||company.en, home=slug==='index', missing=slug==='404', id=products.findIndex(p=>p[2]===slug)
   const rtl=['he','ar','fa','ur'].includes(key)
   const title=i=>{const n=titles[products[i][0]];return n[key]||n.en}
-  const own=i=>more[products[i][0]], said=(i,j)=>{const q=own(i);return q?(q.textos[key]||q.textos.en)[j]:t[(j?34:17)+i]}
+  const own=i=>more[products[i][0]], at=i=>products.slice(0,i).filter(p=>!more[p[0]]).length, said=(i,j)=>{const q=own(i);return q?(q.textos[key]||q.textos.en)[j]:t[(j?34:17)+at(i)]}
   const isLaw=Object.hasOwn(legal,slug), isAbout=slug==='sobre', isSupport=slug==='suporte'
   const icons={
     globe:'<circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.1" ry="9.4"/><path d="M3 12h18"/>',
@@ -34,7 +34,7 @@ function render(D,slug,language,locked,filter) {
   const address=`<address dir="ltr">COMETYARD STUDIO LTDA · CNPJ 70.419.709/0001-01<br>Rua Tenente Lira, 683, Centro<br>Frederico Westphalen – RS, 98400-000, Brasil</address>`
   const foot=`<footer><div class="wrap"><div class="info"><div>${mark}<p>${t[15]}</p></div><div><h2>${link('sobre',t[1])}</h2>${address}</div><div><h2>${link('suporte',t[2])}</h2>${email}${phone}</div></div><div class="bottom"><span dir="ltr">© 2026 CometYard Studio Ltda.</span><div>${link('privacidade',t[13])}${link('termos',t[14])}</div></div></div></footer>`
   const panel=`<dialog id="languages" aria-labelledby="lang-heading"><div class="dlg-header"><div><h2 id="lang-heading">${t[11]}</h2><button class="close" aria-label="${t[12]}">${svg('close')}</button></div><label>${svg('search')}<input type="search" aria-label="${t[11]}" placeholder="${t[11]}" autocomplete="off" spellcheck="false" /></label></div><div class="language-list"><button data-locale="auto" dir="ltr">${svg('globe')} Auto ${locked?'':svg('check')}</button>${Object.keys(names).sort((a,b)=>names[a].localeCompare(names[b],'en')).map(k=>`<button dir="auto" data-locale="${k}" lang="${aliases[k]||k}" ${language===k?'class="selected" aria-current="true"':''}>${names[k]}${language===k?svg('check'):''}</button>`).join('')}<div class="empty" hidden>0</div></div></dialog>`
-  const art=i=>own(i)?`<div class="art"><div class="picture" style="background-image:url(${own(i).arte})" aria-hidden="true"></div></div>`:i===0?'<div class="art exact"><img src="app-01.png" width="192" height="192" alt="'+title(0)+'"></div>':`<div class="art"><div class="picture pos${i%4} set${Math.floor(i/4)}" aria-hidden="true"></div></div>`
+  const art=i=>own(i)?`<div class="art"><div class="picture" style="background-image:url(${own(i).arte})" aria-hidden="true"></div></div>`:i===0?'<div class="art exact"><img src="app-01.png" width="192" height="192" alt="'+title(0)+'"></div>':`<div class="art"><div class="picture pos${at(i)%4} set${Math.floor(at(i)/4)}" aria-hidden="true"></div></div>`
   const icon=i=>`<img class="icon" width="60" height="60" src="app-${products[i][0]}.${i===3?'webp':'png'}" alt="">`
   const state=i=>`<span class="state ${i===0?'live':''}">${i===0?t[9]:t[10]}</span>`
   // Loja sem link publico confirmado fica como "Em breve", sem botao (nunca um link que da erro)
@@ -67,7 +67,7 @@ function render(D,slug,language,locked,filter) {
     const ltr=x=>`<bdi dir="ltr">${x}</bdi>`
     content=`<div class="wrap">${back}<section class="company"><div><p class="eyebrow">${t[1]}</p><h1><bdi dir="ltr">CometYard Studio</bdi></h1><p>${t[15]}</p><p>${n[0]}</p><p>${t[4]}</p></div><div class="observatory" aria-hidden="true"></div></section>
 <section class="ways"><h2>${n[1]}</h2><div class="way-grid">${way('hand',n[2],n[3])}${way('globe',n[4],n[5])}${way('shield',t[13],n[6])}${way('screens','<bdi dir="ltr">Android, iPhone, Windows</bdi>',n[7])}</div></section>
-<section class="facts"><h2>${n[8]}</h2><dl>${fact(n[9],ltr('COMETYARD STUDIO LTDA'))}${fact(n[10],ltr('70.419.709/0001-01'))}${fact(n[11],ltr('Rua Tenente Lira, 683, Centro<br>Frederico Westphalen – RS, 98400-000, Brasil'))}${fact(n[12],`<a dir="ltr" href="tel:+5555996095500">+55 55 99609-5500</a>`)}${fact(n[13],`<a dir="ltr" href="mailto:contact@cometyardstudio.com">contact@cometyardstudio.com</a>`)}</dl></section></div>${others([0,3,11],t[0])}`
+<section class="facts"><h2>${n[8]}</h2><dl>${fact(n[9],ltr('COMETYARD STUDIO LTDA'))}${fact(n[10],ltr('70.419.709/0001-01'))}${fact(n[11],ltr('Rua Tenente Lira, 683, Centro<br>Frederico Westphalen – RS, 98400-000, Brasil'))}${fact(n[12],`<a dir="ltr" href="tel:+5555996095500">+55 55 99609-5500</a>`)}${fact(n[13],`<a dir="ltr" href="mailto:contact@cometyardstudio.com">contact@cometyardstudio.com</a>`)}</dl></section></div>${others([0,3,products.findIndex(p=>p[0]==='14')],t[0])}`
   } else {
     content=`<div class="wrap">${back}<section class="company"><div><h1>${heading}</h1><p>${t[16]}</p><p>${t[29]}</p><p>${t[30]}</p><div class="reach">${email}${phone}</div></div><div class="observatory" aria-hidden="true"></div></section></div>`
   }
